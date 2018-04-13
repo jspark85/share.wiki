@@ -1,4 +1,4 @@
-List of useful links
+List of useful links maintained by [Dr Ji-Sang Park](https://sites.google.com/site/jsparkphys/).
 
 **Science**
 * [General Science](https://github.com/jspark85/share/wiki/Science)
