@@ -3,3 +3,4 @@
 * [The Power of Kawaii: Viewing Cute Images Promotes a Careful Behavior and Narrows Attentional Focus](http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0046362)
 * [Chicken chicken chicken](https://www.youtube.com/watch?v=yL_-1d9OSdk&t=163s)
 * [A group handbook](https://hackingmaterials.com/2017/01/08/our-group-handbook/)
+* [The Shortest Papers Ever Published](https://blog.paperpile.com/shortest-papers/)
