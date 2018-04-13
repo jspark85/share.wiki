@@ -18,6 +18,9 @@ List of useful links
 * [Computer](https://github.com/jspark85/links/wiki/Computer)
 * [Calculation](https://github.com/jspark85/papers/wiki/Calculation)
 
+**Teaching**
+* [Teaching](https://github.com/jspark85/papers/wiki/Teaching)
+
 **Living overseas**
 * [VISA: UK and USA](https://github.com/jspark85/papers/wiki/VISA)
 * [Institutions](https://github.com/jspark85/papers/wiki/Institutions)
