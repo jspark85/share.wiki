@@ -1,1 +1,0 @@
-* [The Power of Kawaii: Viewing Cute Images Promotes a Careful Behavior and Narrows Attentional Focus](http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0046362)
