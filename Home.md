@@ -10,8 +10,9 @@ List of useful links
 **Code**
 * [Calculation](https://github.com/jspark85/papers/wiki/Calculation)
 
-**Writing**
-* [Text](https://github.com/jspark85/links/wiki/Text)
+**Academia**
+* [Writing](https://github.com/jspark85/links/wiki/Text)
+* [Presentation](https://github.com/jspark85/links/wiki/Presentation)
 
 **Gambit**
 * [Gambit](https://github.com/jspark85/papers/wiki/Gambit)
