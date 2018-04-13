@@ -40,8 +40,7 @@
 
     PAO.BasisSize   SZ #DZ SZP DZP ...
 
-    Begin CG opt. move =     
-
 **Energy**
+* Begin CG opt. move =     
 * (Free)E + p*V (eV/cell)  
 * Target enthalpy (eV/cell) 
