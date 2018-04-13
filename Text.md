@@ -5,6 +5,13 @@
 * [Google Translation](https://translate.google.com/)
 * [Grammarly](https://www.grammarly.com/)
 
+**Korean**
+* [물리학 용어집](http://abinitioskim.github.io/phys_ko/)
+* [대한화학회, 화학술어](http://new.kcsnet.or.kr/cheminfo)
+* [한국광학회, 광용어사전검색](http://221.143.46.125/sub_search1.htm)
+* [KAST,핵심과학기술용어집](http://www.kast.or.kr/kr/space/publication.php?bbs_data=aWR4PTMzMyZzdGFydFBhZ2U9MCZsaXN0Tm89MSZ0YWJsZT1jc19iYnNfZGF0YSZjb2RlPW1vayZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPQ==%7C%7C&bgu=view&PHPSESSID=2a3b1481ab16c23365ecdb5aec046c4c)
+* [한국어 맞춤법/문법 검사기](http://speller.cs.pusan.ac.kr/PnuWebSpeller/)
+
 **Latin**
 * [Wikipedia, List of Latin phrases](https://en.wikipedia.org/wiki/List_of_Latin_phrases)
 
