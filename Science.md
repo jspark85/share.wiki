@@ -27,5 +27,9 @@
 * [Scientific American Podcasts](https://www.scientificamerican.com/podcasts/)
 * [Spectrum IEEE](https://spectrum.ieee.org/)
 
+**NEWS**
+* [사이언스온](http://scienceon.hani.co.kr/)
+
 **Academia**
 * [List of academic ranks](https://en.wikipedia.org/wiki/List_of_academic_ranks)
+* [Hibrain.net](https://www.hibrain.net/) [Twitter](https://twitter.com/hibrainnet?lang=en)
