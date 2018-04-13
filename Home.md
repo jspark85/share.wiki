@@ -14,6 +14,7 @@ List of useful links
 * [Reviews](https://github.com/jspark85/papers/wiki/Reviews)
 
 **Code**
+* [Computer](https://github.com/jspark85/links/wiki/Computer)
 * [Calculation](https://github.com/jspark85/papers/wiki/Calculation)
 
 **VISA**
