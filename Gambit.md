@@ -1,2 +1,2 @@
 * [The Power of Kawaii: Viewing Cute Images Promotes a Careful Behavior and Narrows Attentional Focus](http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0046362)
-* [Editorial: Is PRL Too Large to Have an ‘‘Impact’’? PRL (2009)](https://journals.aps.org/edannounce/PhysRevLett.102.060001)
+* [PRL (2009) Editorial: Is PRL Too Large to Have an ‘‘Impact’’?](https://journals.aps.org/edannounce/PhysRevLett.102.060001)
