@@ -1,3 +1,9 @@
+**Workshop**
+[Hands-on Tutorial Workshop 2011 on Ab Initio Molecular Simulations:
+Toward a First-Principles Understanding of
+Materials Properties and Functions](https://th.fhi-berlin.mpg.de/th/Meetings/DFT-workshop-Berlin2011/presentations.php)
+[2018 ICTP/Psi-k/CECAM School on Electron-Phonon Physics from First Principles](http://epw.org.uk/Documentation/School2018)
+
 **VASP**
 * [VASP homepage](https://www.vasp.at/)
 * [VASP Manual](http://cms.mpi.univie.ac.at/vasp/vasp/vasp.html)
