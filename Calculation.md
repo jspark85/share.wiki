@@ -53,6 +53,7 @@ Materials Properties and Functions](https://th.fhi-berlin.mpg.de/th/Meetings/DFT
 * Structure [DiffPy](http://www.diffpy.org/)
 * Phonon [Phonopy](https://atztogo.github.io/phonopy/)
 * Phonon [Phono3py](https://atztogo.github.io/phono3py/)
+* [Installation of Phonopy using Conda](https://anaconda.org/conda-forge/phonopy)
 * Tight Binding [Python Tight Binding (PythTB)](http://www.physics.rutgers.edu/pythtb/)
 * [HenkelmanGroup](http://henkelmanlab.org/code/) vtst, bader, eon, tsase
 * Lattice matching [ELS](https://github.com/keeeto/ElectronicLatticeMatch)
