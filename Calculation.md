@@ -40,6 +40,10 @@ Materials Properties and Functions](https://th.fhi-berlin.mpg.de/th/Meetings/DFT
 * [Pymatgen Basic](http://pymatgen.org/_static/Basic%20functionality.html)
 * [ASE](https://wiki.fysik.dtu.dk/ase/tutorials/tutorials.html#tutorials)
 
+**Repository**
+* [Zenodo](https://zenodo.org/)
+* [Nomad](https://nomad-repository.eu/)
+
 **miscellaneous**
 * Chemical Potentials [cplap](https://github.com/jbuckeridge/cplap)
 * Defects [pylada](https://github.com/pylada/pylada-defects)
