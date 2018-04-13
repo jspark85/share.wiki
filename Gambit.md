@@ -11,6 +11,6 @@
 **Papers**
 * [The Shortest Papers Ever Published](https://blog.paperpile.com/shortest-papers/)
 * [J. K. Gardner  L. Knopoff (1974) Is the sequence of earthquakes in Southern California, with aftershocks removed, Poissonian?](https://pubs.geoscienceworld.org/ssa/bssa/article/64/5/1363/117341/is-the-sequence-of-earthquakes-in-southern)
+* [(2011) Can apparent superluminal neutrino speeds be explained as a quantum weak measurement?](https://arxiv.org/abs/1110.2832)
+* [(2012) The Power of Kawaii: Viewing Cute Images Promotes a Careful Behavior and Narrows Attentional Focus](http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0046362)
 * [Susan E. Hough (2018) Do Large (Magnitude  ≥8 ) Global Earthquakes Occur on Preferred Days of the Calendar Year or Lunar Cycle?](https://pubs.geoscienceworld.org/ssa/srl/article/525827/do-large-magnitude-8-global-earthquakes-occur-on)
-* [Can apparent superluminal neutrino speeds be explained as a quantum weak measurement?](https://arxiv.org/abs/1110.2832)
-* [The Power of Kawaii: Viewing Cute Images Promotes a Careful Behavior and Narrows Attentional Focus](http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0046362)
