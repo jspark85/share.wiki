@@ -1,0 +1,14 @@
+**Operating Systems**
+* [Mac keyboard shortcuts](https://support.apple.com/en-us/HT201236)
+* [Keyboard shortcuts for Windows](https://support.microsoft.com/en-us/help/12445/windows-keyboard-shortcuts)
+* [List of Unix commands](https://en.wikipedia.org/wiki/List_of_Unix_commands)
+* [List of DOS commands](https://en.wikipedia.org/wiki/List_of_DOS_commands)
+
+**Python**
+* [Ideone](https://ideone.com/)
+* [Python Programming](https://en.wikibooks.org/wiki/Python_Programming)
+* [Scipy](https://docs.scipy.org/doc/numpy/reference/routines.html)
+* [Scipy Lecture Notes](http://www.scipy-lectures.org/)
+* [jupyter](http://jupyter.org/index.html)
+* [생활코딩 Python & Ruby](https://opentutorials.org/course/1750)
+* [Python 3 Cheat Sheet](https://perso.limsi.fr/pointal/_media/python:cours:mementopython3-english.pdf)
