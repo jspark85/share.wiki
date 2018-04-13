@@ -20,6 +20,12 @@
 * [List of Unicode characters](https://en.wikipedia.org/wiki/List_of_Unicode_characters)
 
 **LaTeX**
+* [WIKIBOOKS LaTeX/Mathematics](https://en.wikibooks.org/wiki/LaTeX/Mathematics)
+* [REVTeX Home Page](https://journals.aps.org/revtex)
+* [Reference sheet for natbib usage](http://merkel.texture.rocks/Latex/natbib.php)
+* [LaTeX Poster Template](http://www.brian-amberg.de/uni/poster/)
+* [KTUG (한글텍 사용자 그룹)](http://www.ktug.org/xe/)
+* [overleaf](https://www.overleaf.com)
 * [Online LaTeX Equation Editor](http://www.codecogs.com/latex/eqneditor.php)
 * [Detexify](http://detexify.kirelabs.org/classify.html)
 
