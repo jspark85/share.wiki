@@ -24,11 +24,12 @@
 
 **General**
 * [Causes of Color](http://www.webexhibits.org/causesofcolor/index.html)
-* [Scientific American Podcasts](https://www.scientificamerican.com/podcasts/)
-* [Spectrum IEEE](https://spectrum.ieee.org/)
+* [In Silico Flurries Computing a world of snowflakes](https://blogs.scientificamerican.com/sa-visual/in-silico-flurries/?utm_source=twitter&utm_medium=social&utm_campaign=sa-editorial-social&utm_content&utm_term&sf185148489=1)
 
 **NEWS**
 * [사이언스온](http://scienceon.hani.co.kr/)
+* [Scientific American Podcasts](https://www.scientificamerican.com/podcasts/)
+* [Spectrum IEEE](https://spectrum.ieee.org/)
 
 **Academia**
 * [List of academic ranks](https://en.wikipedia.org/wiki/List_of_academic_ranks)
