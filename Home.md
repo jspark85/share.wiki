@@ -4,7 +4,7 @@ List of useful links
 * [Reviews](https://github.com/jspark85/papers/wiki/Reviews)
 
 **Code**
-* [Some useful sites about VASP](https://github.com/jspark85/papers/wiki/VASP)
+* [Calculation](https://github.com/jspark85/papers/wiki/Calculation)
 
 **Writing**
 * [Writing tools](https://github.com/jspark85/papers/wiki/Writing-tools)
