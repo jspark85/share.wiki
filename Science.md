@@ -18,6 +18,7 @@
 **Physics** 
 * [The Feynman Lectures on Physics](http://www.feynmanlectures.caltech.edu/)
 * [The Nobel Prizes in Physics](https://www.nobelprize.org/nobel_prizes/physics/laureates/)
+* [Astronomy Picture of the Day](https://apod.nasa.gov/apod/astropix.html)
 
 **Chemistry**
 * [Oxidation states](https://en.wikipedia.org/wiki/List_of_oxidation_states_of_the_elements)
