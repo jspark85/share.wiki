@@ -24,18 +24,26 @@
 * [Download](https://launchpad.net/siesta)
 * [Potentials](https://departments.icmab.es/leem/siesta/Databases/Pseudopotentials/periodictable-intro.html)
 
-**Pymatgen**
-* [Homepage](http://pymatgen.org/index.html)
-* [Basic](http://pymatgen.org/_static/Basic%20functionality.html)
+**LAMMPS**
+* [LAMMPS](http://lammps.sandia.gov/)
+* [LAMMPS tutorials 1](https://icme.hpc.msstate.edu/mediawiki/index.php/LAMMPS_tutorials)
+* [LAMMPS tutorials 1](http://lammps.sandia.gov/tutorials.html)
 
 **Potentials**
 * [Pseudo Dojo](http://www.pseudo-dojo.org/)
 
-**Chemical Potentials**
-* [cplap](https://github.com/jbuckeridge/cplap)
+**General tools**
+* [Pymatgen Homepage](http://pymatgen.org/index.html)
+* [Pymatgen Basic](http://pymatgen.org/_static/Basic%20functionality.html)
+* [ASE](https://wiki.fysik.dtu.dk/ase/tutorials/tutorials.html#tutorials)
 
-**Defects**
-* [pylada](https://github.com/pylada/pylada-defects)
-
-**Fermi level**
-* [sc-fermi](https://github.com/jbuckeridge/sc-fermi)
+**miscellaneous**
+* Chemical Potentials [cplap](https://github.com/jbuckeridge/cplap)
+* Defects [pylada](https://github.com/pylada/pylada-defects)
+* Fermi level [sc-fermi](https://github.com/jbuckeridge/sc-fermi)
+* Band Unfolding [BandUP: Band Unfolding code for Plane-wave based calculations](https://www.ifm.liu.se/theomod/compphys/band-unfolding/)
+* Structure [R.I.N.G.S.](http://rings-code.sourceforge.net/)
+* Structure [DiffPy](http://www.diffpy.org/)
+* Phonon [Phonopy](https://atztogo.github.io/phonopy/)
+* Phonon [Phono3py](https://atztogo.github.io/phono3py/)
+* Tight Binding [Python Tight Binding (PythTB)](http://www.physics.rutgers.edu/pythtb/)
