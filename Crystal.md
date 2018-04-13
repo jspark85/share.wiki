@@ -1,0 +1,16 @@
+**Real space**
+* [AFLOW](http://materials.duke.edu/awrapper.html)
+* [NSM Archive](http://www.ioffe.ru/SVA/NSM/Semicond/index.html)
+* [JARVIS-DFT](https://www.ctcms.nist.gov/~knc6/JVASP.html)
+* [American Mineralogist Crystal Structure Database](http://rruff.geo.arizona.edu/AMS/amcsd.php)
+* [Materials Project](https://www.materialsproject.org/)
+* [Crystal Structure Database](https://serc.carleton.edu/research_education/crystallography/xldatabases.html)
+* [ICSD](https://icsd.fiz-karlsruhe.de/search/index.xhtml;jsessionid=371093E73DF774FE6131C671C532B413)
+* [ICSD, KISTI](http://icsd.kisti.re.kr/first.jsp)
+* [Citrination](https://citrination.com/users/sign_in)
+* [Understanding and denoting space groups](https://bruceravel.github.io/demeter/artug/atoms/space.html)
+* [cctbx](http://cci.lbl.gov/cctbx/index.html)
+* [International Tables for Crystallography Symmetry database](http://it.iucr.org/resources/symmetrydatabase/)
+
+**Reciprocal space**
+** [SeeK-path](https://www.materialscloud.org/work/tools/seekpath)
