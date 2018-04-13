@@ -7,7 +7,7 @@
 
 **Supercomputers**
 * [EU PRACE](http://www.prace-ri.eu/prace-project-access/)
-* [UKARCHER(Status)](http://www.archer.ac.uk/documentation/user-guide/batch.php#sec-5.8)
+* [UK ARCHER(Status)](http://www.archer.ac.uk/documentation/user-guide/batch.php#sec-5.8)
 * [Thomas](https://wiki.rc.ucl.ac.uk/wiki/Thomas)
 * [ANL Laboratory Computing Resource Center](http://www.lcrc.anl.gov/)
 * [ANL CNM - Proposal System](https://pico.cnm.anl.gov/proposals/people/login)
