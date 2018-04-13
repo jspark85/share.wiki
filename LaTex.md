@@ -34,4 +34,6 @@ A & B \\ \hline
 
 \subsection{}
 
+**Clear Page**
+
 \clearpage
