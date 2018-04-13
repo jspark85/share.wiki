@@ -1,4 +1,4 @@
-Calculations: VASP
+**Calculations: VASP**
 
 * [VASP homepage](https://www.vasp.at/)
 * [VASP Manual](http://cms.mpi.univie.ac.at/vasp/vasp/vasp.html)
