@@ -8,3 +8,6 @@ List of useful links
 
 **Writing**
 * [Writing tools](https://github.com/jspark85/papers/wiki/Writing-tools)
+
+**Fun**
+* [For fun](https://github.com/jspark85/papers/wiki/For-fun)
