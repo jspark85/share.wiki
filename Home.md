@@ -16,7 +16,7 @@ List of useful links
 * [Calculation](https://github.com/jspark85/papers/wiki/Calculation)
 
 **VISA**
-* [UK](https://github.com/jspark85/papers/wiki/UK_visa)
+* [UK and USA](https://github.com/jspark85/papers/wiki/VISA)
 
 **Gambit**
 * [Gambit](https://github.com/jspark85/papers/wiki/Gambit)
