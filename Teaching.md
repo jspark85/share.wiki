@@ -4,9 +4,13 @@
 * [mentimeter](https://www.mentimeter.com/app)
 
 **Quantum mechanics**
+* [Are you a quantum mechanic? Take the quantum quiz](https://insidetheperimeter.ca/are-you-a-quantum-mechanic-take-the-quantum-quiz/)
 * [MATLAB codes for teaching quantum physics: Part 1](https://arxiv.org/abs/0704.1622)
 * [WavePacket: A Matlab package for numerical quantum dynamics. II: Open quantum systems, optimal control, and model reduction](https://arxiv.org/abs/1707.06077)
 * [Teaching quantum mechanics to over 14,000 nonscientists](https://arxiv.org/abs/1712.02660)
+
+**Math**
+* [서울대 최병선 교수의 통계학 저서 pdf 버전 무료공개](http://m.cafe.daum.net/statsas/3E53/167?svc=sns)
 
 **Study Abroad**
 * [KOOC_"유학과 취업을 위한 문서 작성법"_KAIST 인문사회과학부 박선민 교수](https://www.youtube.com/watch?v=hqFiFAEf28s&feature=youtu.be)
