@@ -1,0 +1,26 @@
+* Nobody kicks the dead dog -- Dale Carnegie
+* We tend to give too much credit to whichever clever person is standing nearby at the right moment -- Matt Ridley
+* The Feynman Algorithm: Write down the problem. Think real hard. Write down the solution.
+* I can’t be as confident about computer science as I can about biology. Biology easily has 500 years of exciting problems to work on. It’s at that level. -- Donald Knuth
+* Science is what we understand well enough to explain to a computer. Art is everything else we do. -- Donald Knuth
+* Science is knowledge which we understand so well that we can teach it to a computer; and if we don't fully understand something, it is an art to deal with it. -- Donald Knuth
+* People are like crystals. It is the defects in them that make them interesting. - Sir F.Charles Frank
+* It takes a wise man to know whether he has found a ROPE or LOST A MULE. - Anonymous
+* People who boast about their I.Q. are losers. - Stephen Hawking (NYT)
+* Hire for Attitude, Train for Skill - Southwest
+* What good is a newborn baby? - Faraday (New Scientist)
+* No matter how great the talent or efforts, something just take time. You can’t produce a baby in one month by getting nine women pregnant. - Warren Buffet
+* You don't have to be brilliant, only a little bit wiser than the other guys, on average, for a long, long time. - Charlie Munger
+* Those who keep learning, will keep rising in life. - Charlie Munger
+* If you're lazy and unreliable, it doesn't matter what you're good at. - Charlie Munger
+* Imagination is more important than knowledge. - Albert Einstein
+* When it is dark enough, you can see the stars. - Ralph Waldo Emerson
+* Don't drift into self-pity because it doesn't solve any problems. - Charlie Munger
+* Life has terrible and unfair blows. Utilize them in a constructive fashion. - Charlie Munger
+* Nothing in life is to be feared, it is only to be understood. Now is the time to understand more, so that we may fear less. ― Marie Curie
+* You cannot teach a man anything; you can only help him discover it in himself. - Galileo
+* You can know the name of that bird in all the languages of the world, but when you're finished, you'll know absolutely nothing whatever about the bird. You'll only know about humans in different places, and what they call the bird. ... I learned very early the difference between knowing the name of something and knowing something. - Feynman
+* Real knowledge is knowing that you don't know anything. - Charlie Munger
+* Keep it simple. - Charlie Munger
+* Avoid extremely intense ideology because it ruins your mind. - Charlie Munger
+* Plans are worthless, but planning is everything. Dwight D. Eisenhower
