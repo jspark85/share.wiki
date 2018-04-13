@@ -29,6 +29,7 @@
 
 **NEWS**
 * [사이언스온](http://scienceon.hani.co.kr/)
+* [물리학과 첨단기술](http://webzine.kps.or.kr/)
 * [Scientific American Podcasts](https://www.scientificamerican.com/podcasts/)
 * [Spectrum IEEE](https://spectrum.ieee.org/)
 
