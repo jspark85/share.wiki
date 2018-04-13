@@ -1,33 +1,30 @@
-Sorting
+**Sorting**
 
-ls -ltr
+* ls -ltr
+* sort -n
+* sort -k 2n
+* sort -k2,2 -k1,1 
+* sort -rk 2n
+* sort +1 filename
+* sort -u filename
 
-sort -n
+**Weather**
 
-sort -k 2n
+* curl wttr.in/london
+* curl wttr.in/daejeon
 
-sort -k2,2 -k1,1 
+**Calendar**
 
-sort -rk 2n
+* cal
 
-sort +1 filename
+**que**
 
-sort -u filename
+* qalter
 
-Weather
+**Disconnecting**
 
-curl wttr.in/london
+* ServerAliveInterval=120 #[Keep SSH Sessions From Disconnecting](https://lonesysadmin.net/2011/11/03/keep-ssh-sessions-from-disconnecting/)
 
-curl wttr.in/daejeon
+**rsync**
 
-Calendar
-
-cal
-
-que
-
-qalter
-
-ServerAliveInterval=120 #[Keep SSH Sessions From Disconnecting](https://lonesysadmin.net/2011/11/03/keep-ssh-sessions-from-disconnecting/)
-
-rsync -azP --exclude=WAVECAR --exclude=CHGCAR --exclude=CHG --size-only id@xxx.xxxt.xxc.xx:source destination # You can also add "--delete" but be carefull.
+* rsync -azP --exclude=WAVECAR --exclude=CHGCAR --exclude=CHG --size-only id@xxx.xxxt.xxc.xx:source destination # You can also add "--delete" but be carefull.
