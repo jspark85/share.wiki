@@ -6,9 +6,9 @@
 * Science is knowledge which we understand so well that we can teach it to a computer; and if we don't fully understand something, it is an art to deal with it. -- Donald Knuth
 * People are like crystals. It is the defects in them that make them interesting. - Sir F.Charles Frank
 * It takes a wise man to know whether he has found a ROPE or LOST A MULE. - Anonymous
-* People who boast about their I.Q. are losers. - Stephen Hawking (NYT)
+* People who boast about their I.Q. are losers. - Stephen Hawking ([NYT](https://www.nytimes.com/2004/12/12/magazine/the-science-of-secondguessing.html))
 * Hire for Attitude, Train for Skill - Southwest
-* What good is a newborn baby? - Faraday (New Scientist)
+* What good is a newborn baby? - Faraday ([New Scientist](https://www.newscientist.com/article/mg20727771-100-zeros-to-heroes-whats-the-use-of-electricity/))
 * No matter how great the talent or efforts, something just take time. You can’t produce a baby in one month by getting nine women pregnant. - Warren Buffet
 * You don't have to be brilliant, only a little bit wiser than the other guys, on average, for a long, long time. - Charlie Munger
 * Those who keep learning, will keep rising in life. - Charlie Munger
