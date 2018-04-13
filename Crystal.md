@@ -13,4 +13,4 @@
 * [International Tables for Crystallography Symmetry database](http://it.iucr.org/resources/symmetrydatabase/)
 
 **Reciprocal space**
-** [SeeK-path](https://www.materialscloud.org/work/tools/seekpath)
+* [SeeK-path](https://www.materialscloud.org/work/tools/seekpath)
