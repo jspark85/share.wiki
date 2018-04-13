@@ -24,3 +24,4 @@
 * [Mobile Solar chargers (AMAZON)](https://www.amazon.co.uk/solar-phone-chargers/b?ie=UTF8&node=1340852031)
 * [Road surface made of solar panels](https://www.wired.com/2014/05/solar-road/)
 * [Wall of solar panels?](http://fortune.com/2017/06/23/fact-checking-donald-trump-solar-powered-wall/)
+* [Scienctific American (2017) Sphere Made to Redefine Kilogram Has Purest Silicon Ever Created](https://www.scientificamerican.com/article/sphere-made-to-redefine-kilogram-has-purest-silicon-ever-created/)
