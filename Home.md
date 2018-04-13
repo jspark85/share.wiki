@@ -11,7 +11,7 @@ List of useful papers
 1. Rev. Mod. Phys. 77, 1173 (2005). [Isotope effects on the optical spectra of semiconductors](https://journals.aps.org/rmp/abstract/10.1103/RevModPhys.77.1173)
 1. Rev. Mod. Phys. 82, 427 (2010). [Colloquium: Structural, electronic, and transport properties of silicon nanowires](https://journals.aps.org/rmp/abstract/10.1103/RevModPhys.82.427)
 
-Review papers (Semiconductor, others)
+**Review papers (Semiconductor, others)**
 
 1. Rev. Mod. Phys. 36, 240 (1964). [The Existence of a Superconducting State in Semiconductors](https://journals.aps.org/rmp/abstract/10.1103/RevModPhys.36.240)
 1. Rev. Mod. Phys. 40, 812 (1968). [Localization of Electrons in Impure Semiconductors by a Magnetic Field](https://journals.aps.org/rmp/abstract/10.1103/RevModPhys.40.812)
@@ -20,7 +20,7 @@ Review papers (Semiconductor, others)
 1. Rev. Mod. Phys. 87, 1311 (2015). [Spinodal nanodecomposition in semiconductors doped with transition metals](https://journals.aps.org/rmp/abstract/10.1103/RevModPhys.87.1311)
 1. Rev. Mod. Phys. 89, 011001 (2017). [Colloquium: Persistent spin textures in semiconductor nanostructures](https://journals.aps.org/rmp/abstract/10.1103/RevModPhys.89.011001)
 
-Review papers (Calculation method)
+**Review papers (Calculation method)**
 
 1. Rev. Mod. Phys. 32, 275 (1960). [Basis Functions for Ab Initio Calculations](https://journals.aps.org/rmp/abstract/10.1103/RevModPhys.32.275)
 1. Rev. Mod. Phys. 55, 645 (1983). [The Monte Carlo method for the solution of charge transport in semiconductors with applications to covalent materials](https://journals.aps.org/rmp/abstract/10.1103/RevModPhys.55.645)
@@ -36,7 +36,7 @@ Review papers (Calculation method)
 1. [Electrical Polarization and Orbital Magnetization: The Modern Theories](http://psi-k.net/download/highlights/Highlight_96.pdf)
 1. [An Introduction to Maximally-Localized Wannier Functions](http://psi-k.net/download/highlights/Highlight_57.pdf)
 
-Review papers (Defect)
+**Review papers (Defect)**
 
 1. J. Appl. Phys. 95, 3851 (2004). [First-principles calculations for defects and impurities: Applications to III- nitrides](https://aip.scitation.org/doi/abs/10.1063/1.1682673)
 1. Rev. Mod. Phys. 85, 1583 (2013). [Defect identification in semiconductors with positron annihilation: Experiment and theory](https://journals.aps.org/rmp/abstract/10.1103/RevModPhys.85.1583)
