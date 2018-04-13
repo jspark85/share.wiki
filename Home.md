@@ -1,30 +1,41 @@
 List of useful links
 
 **Science**
-* [General Science](https://github.com/jspark85/papers/wiki/Science)
-* [Semiconductor](https://github.com/jspark85/links/wiki/Semiconductor)
-* [Crystal](https://github.com/jspark85/links/wiki/Crystal)
+* [General Science](https://github.com/jspark85/share/wiki/Science)
+* [Semiconductor](https://github.com/jspark85/share/wiki/Semiconductor)
+* [Crystal](https://github.com/jspark85/share/wiki/Crystal)
 
 **Paper**
-* [Reviews](https://github.com/jspark85/papers/wiki/Reviews)
+* [Reviews](https://github.com/jspark85/share/wiki/Reviews)
 
 **Academia**
-* [Writing](https://github.com/jspark85/links/wiki/Text)
-* [Visualization](https://github.com/jspark85/links/wiki/Graphic)
-* [Presentation](https://github.com/jspark85/links/wiki/Presentation)
-* [Grant](https://github.com/jspark85/links/wiki/Grant)
+* [Writing](https://github.com/jspark85/share/wiki/Text)
+* [Visualization](https://github.com/jspark85/share/wiki/Graphic)
+* [Presentation](https://github.com/jspark85/share/wiki/Presentation)
+* [Grant](https://github.com/jspark85/share/wiki/Grant)
 
 **Code**
-* [Computer](https://github.com/jspark85/links/wiki/Computer)
-* [Calculation](https://github.com/jspark85/papers/wiki/Calculation)
+* [Computer](https://github.com/jspark85/share/wiki/Computer)
+* [Calculation](https://github.com/jspark85/share/wiki/Calculation)
 
 **Teaching**
-* [Teaching](https://github.com/jspark85/papers/wiki/Teaching)
+* [Teaching](https://github.com/jspark85/share/wiki/Teaching)
 
 **Living overseas**
-* [VISA: UK and USA](https://github.com/jspark85/papers/wiki/VISA)
-* [Institutions](https://github.com/jspark85/papers/wiki/Institutions)
+* [VISA: UK and USA](https://github.com/jspark85/share/wiki/VISA)
+* [Institutions](https://github.com/jspark85/share/wiki/Institutions)
 
 **Gambit**
-* [Gambit](https://github.com/jspark85/papers/wiki/Gambit)
-* [Personal](https://github.com/jspark85/links/wiki/Personal)
+* [Gambit](https://github.com/jspark85/share/wiki/Gambit)
+* [Personal](https://github.com/jspark85/share/wiki/Personal)
+
+**Tips**
+* [Emoji and unicodes](https://github.com/jspark85/share/wiki/Emoji)
+* [Quote](https://github.com/jspark85/share/wiki/Quote)
+* [LaTex](https://github.com/jspark85/share/wiki/LaTex)
+* [UNIX](https://github.com/jspark85/share/wiki/UNIX)
+* [Python](https://github.com/jspark85/share/wiki/Python)
+* [VASP](https://github.com/jspark85/share/wiki/VASP)
+* [VESTA](https://github.com/jspark85/share/wiki/VESTA)
+* [WANNIER90](https://github.com/jspark85/share/wiki/WANNIER90)
+* [SIESTA](https://github.com/jspark85/share/wiki/SIESTA)
