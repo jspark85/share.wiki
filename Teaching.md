@@ -7,3 +7,7 @@
 * [MATLAB codes for teaching quantum physics: Part 1](https://arxiv.org/abs/0704.1622)
 * [WavePacket: A Matlab package for numerical quantum dynamics. II: Open quantum systems, optimal control, and model reduction](https://arxiv.org/abs/1707.06077)
 * [Teaching quantum mechanics to over 14,000 nonscientists](https://arxiv.org/abs/1712.02660)
+
+**Study Abroad**
+* [KOOC_"유학과 취업을 위한 문서 작성법"_KAIST 인문사회과학부 박선민 교수](https://www.youtube.com/watch?v=hqFiFAEf28s&feature=youtu.be)
+* [2018 미국 대학원 유학 가이드북](http://www.leadersuhak.com/2018-%EB%AF%B8%EA%B5%AD-%EB%8C%80%ED%95%99%EC%9B%90-%EC%9C%A0%ED%95%99-%EA%B0%80%EC%9D%B4%EB%93%9C%EB%B6%81-2/?ckattempt=1)
