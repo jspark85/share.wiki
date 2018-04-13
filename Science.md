@@ -1,0 +1,31 @@
+**Unit**
+* [Energy Units Converter](http://www.colby.edu/chemistry/PChem/Hartree.html)
+* [Energy Unit Conversions](http://halas.rice.edu/conversions)
+* [NIST Unit Conversion](https://www.nist.gov/pml/weights-and-measures/metric-si/unit-conversion)
+* [Wikipedia, Conversion of units](https://en.wikipedia.org/wiki/Conversion_of_units)
+* [International System of Units](https://en.wikipedia.org/wiki/International_System_of_Units)
+* [Centimetre–gram–second system of units](https://en.wikipedia.org/wiki/Centimetre%E2%80%93gram%E2%80%93second_system_of_units)
+* [Physical Constants and Astronomical Data](http://www.astro.wisc.edu/~dolan/constants.html)
+* [Proposed Redefinition of SI base Units](https://en.wikipedia.org/wiki/Proposed_redefinition_of_SI_base_units)
+* [Physical constant](https://en.wikipedia.org/wiki/Physical_constant)
+
+**Atoms**
+* [Atomic Reference Data for Electronic Structure Calculations](https://www.nist.gov/pml/data/atomic-reference-data-electronic-structure-calculations)
+* [WebElements Periodic Table](https://www.webelements.com/)
+* [RSC Periodic Table](http://www.rsc.org/periodic-table)
+* [Wikipedia Periodic Table](https://en.wikipedia.org/wiki/Periodic_table)
+
+**Physics** 
+* [The Feynman Lectures on Physics](http://www.feynmanlectures.caltech.edu/)
+* [The Nobel Prizes in Physics](https://www.nobelprize.org/nobel_prizes/physics/laureates/)
+
+**Chemistry**
+* [Oxidation states](https://en.wikipedia.org/wiki/List_of_oxidation_states_of_the_elements)
+
+**General**
+* [Causes of Color](http://www.webexhibits.org/causesofcolor/index.html)
+* [Scientific American Podcasts](https://www.scientificamerican.com/podcasts/)
+* [Spectrum IEEE](https://spectrum.ieee.org/)
+
+**Academia**
+* [List of academic ranks](https://en.wikipedia.org/wiki/List_of_academic_ranks)
