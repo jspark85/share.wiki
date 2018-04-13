@@ -1,11 +1,14 @@
-**Text**
+**Basic**
 * [PV Education](http://www.pveducation.org/)
 * [Arno Smets, TU Delft. Solar Energy](https://www.edx.org/course/solar-energy-delftx-et3034x-0)
 * [Chenming Hu, "Modern Semiconductor Devices for Integrated Circuits" and "SOLAR CELLS - From Basics to Advanced Systems"](https://people.eecs.berkeley.edu/~hu/)
 
-**Simulation**
+**Solar cell simulation**
 * [Solcore](https://github.com/dalonsoa/solcore5)
 * [AFORS-HET: numerical simulation of Solar Cells and Measurements](https://www.helmholtz-berlin.de/forschung/oe/ee/si-pv/projekte/asicsi/afors-het/index_en.html)
+
+**Growth**
+* [How Atomic Layer Deposition Works](https://semiengineering.com/a-look-at-atomic-layer-deposition-2/)
 
 **STARCELL**
 * [Starcell](http://www.starcell.eu/)
