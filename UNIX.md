@@ -27,4 +27,4 @@
 
 **rsync**
 
-* rsync -azP --exclude=WAVECAR --exclude=CHGCAR --exclude=CHG --size-only id@xxx.xxxt.xxc.xx:source destination # You can also add "--delete" but be carefull.
+* rsync -azP --exclude=WAVECAR --exclude=CHGCAR --exclude=CHG --size-only id@xxx.xxx.xx.xx:source destination # You can also add "--delete" but be carefull.
