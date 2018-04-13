@@ -10,3 +10,4 @@
 * [Google Translation ](https://translate.google.com/)
 * [Grammarly](https://www.grammarly.com/)
 * [Detexify](http://detexify.kirelabs.org/classify.html)
+* P. Kamat, [How to write an effective how to write an effective research paper](https://www3.nd.edu/~pkamat/pdf/researchpaper.pdf)
