@@ -8,6 +8,7 @@
 * Rev. Mod. Phys. 74, 895 (2002). [Theory of ultrafast phenomena in photoexcited semiconductors](https://journals.aps.org/rmp/abstract/10.1103/RevModPhys.74.895)
 * Rev. Mod. Phys. 77, 1173 (2005). [Isotope effects on the optical spectra of semiconductors](https://journals.aps.org/rmp/abstract/10.1103/RevModPhys.77.1173)
 * Rev. Mod. Phys. 82, 427 (2010). [Colloquium: Structural, electronic, and transport properties of silicon nanowires](https://journals.aps.org/rmp/abstract/10.1103/RevModPhys.82.427)
+* Journal of Vacuum Science & Technology A: Vacuum, Surfaces, and Films 31, 050821 (2013). [Band offsets, Schottky barrier heights, and their effects on electronic devices](https://avs.scitation.org/doi/10.1116/1.4818426)
 
 **Review papers (Semiconductor, others)**
 
