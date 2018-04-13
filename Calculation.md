@@ -59,3 +59,4 @@ Materials Properties and Functions](https://th.fhi-berlin.mpg.de/th/Meetings/DFT
 * [HenkelmanGroup](http://henkelmanlab.org/code/) vtst, bader, eon, tsase
 * Lattice matching [ELS](https://github.com/keeeto/ElectronicLatticeMatch)
 * [Pseudo Dojo](http://www.pseudo-dojo.org/)
+* [CASM: A Clusters Approach to Statistical Mechanics](https://github.com/prisms-center/CASMcode)
