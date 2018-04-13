@@ -4,7 +4,8 @@ List of useful links
 * [Reviews](https://github.com/jspark85/papers/wiki/Reviews)
 
 **Science**
-* [Science](https://github.com/jspark85/papers/wiki/Science)
+* [General Science](https://github.com/jspark85/papers/wiki/Science)
+* [Semiconductor](https://github.com/jspark85/links/wiki/Semiconductor)
 
 **Code**
 * [Calculation](https://github.com/jspark85/papers/wiki/Calculation)
