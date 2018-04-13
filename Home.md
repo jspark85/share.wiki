@@ -11,7 +11,7 @@ List of useful links
 * [Calculation](https://github.com/jspark85/papers/wiki/Calculation)
 
 **Writing**
-* [Writing tools](https://github.com/jspark85/papers/wiki/Writing-tools)
+* [Text](https://github.com/jspark85/links/wiki/Text)
 
 **Gambit**
 * [Gambit](https://github.com/jspark85/papers/wiki/Gambit)
