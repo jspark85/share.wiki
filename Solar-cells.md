@@ -1,0 +1,23 @@
+**Text**
+* [PV Education](http://www.pveducation.org/)
+* [Arno Smets, TU Delft. Solar Energy](https://www.edx.org/course/solar-energy-delftx-et3034x-0)
+* [Chenming Hu, "Modern Semiconductor Devices for Integrated Circuits" and "SOLAR CELLS - From Basics to Advanced Systems"](https://people.eecs.berkeley.edu/~hu/)
+
+**Simulation**
+* [Solcore](https://github.com/dalonsoa/solcore5)
+* [AFORS-HET: numerical simulation of Solar Cells and Measurements](https://www.helmholtz-berlin.de/forschung/oe/ee/si-pv/projekte/asicsi/afors-het/index_en.html)
+
+**STARCELL**
+* [Starcell](http://www.starcell.eu/)
+* [European Commission, Starcell](https://cordis.europa.eu/project/rcn/206577_en.html)
+
+**Efficiency**
+* [NREL Efficiency Chart](https://www.nrel.gov/pv/assets/images/efficiency-chart.png)
+
+**Applications**
+* [Wearables](https://spectrum.ieee.org/energywise/energy/renewables/stretchy-waterproof-solar-cells-to-power-wearables?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+IeeeSpectrum+%28IEEE+Spectrum%29)
+* [Solar power plant (e.g. Dubai)](https://www.thenational.ae/business/abu-dhabi-plant-to-produce-region-s-cheapest-electricity-from-solar-1.29977)
+* [Home solar panels and battery storage (e.g. IKEA)](https://www.ikea.com/gb/en/ikea/solar-panels/)
+* [Mobile Solar chargers (AMAZON)](https://www.amazon.co.uk/solar-phone-chargers/b?ie=UTF8&node=1340852031)
+* [Road surface made of solar panels](https://www.wired.com/2014/05/solar-road/)
+* [Wall of solar panels?](http://fortune.com/2017/06/23/fact-checking-donald-trump-solar-powered-wall/)
