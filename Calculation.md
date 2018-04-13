@@ -29,9 +29,6 @@
 * [LAMMPS tutorials 1](https://icme.hpc.msstate.edu/mediawiki/index.php/LAMMPS_tutorials)
 * [LAMMPS tutorials 1](http://lammps.sandia.gov/tutorials.html)
 
-**Potentials**
-* [Pseudo Dojo](http://www.pseudo-dojo.org/)
-
 **General tools**
 * [Pymatgen Homepage](http://pymatgen.org/index.html)
 * [Pymatgen Basic](http://pymatgen.org/_static/Basic%20functionality.html)
@@ -47,3 +44,6 @@
 * Phonon [Phonopy](https://atztogo.github.io/phonopy/)
 * Phonon [Phono3py](https://atztogo.github.io/phono3py/)
 * Tight Binding [Python Tight Binding (PythTB)](http://www.physics.rutgers.edu/pythtb/)
+* [HenkelmanGroup](http://henkelmanlab.org/code/) vtst, bader, eon, tsase
+* Lattice matching [ELS](https://github.com/keeeto/ElectronicLatticeMatch)
+* [Pseudo Dojo](http://www.pseudo-dojo.org/)
