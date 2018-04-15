@@ -9,13 +9,12 @@
 * You don't have to be brilliant, only a little bit wiser than the other guys, on average, for a long, long time. - Charlie Munger
 * Those who keep learning, will keep rising in life. - Charlie Munger
 * If you're lazy and unreliable, it doesn't matter what you're good at. - Charlie Munger
-* When it is dark enough, you can see the stars. - Ralph Waldo Emerson
 * Don't drift into self-pity because it doesn't solve any problems. - Charlie Munger
 * Nothing in life is to be feared, it is only to be understood. Now is the time to understand more, so that we may fear less. ― Marie Curie
 
 **Life**
 * Life has terrible and unfair blows. Utilize them in a constructive fashion. - Charlie Munger
-* Avoid extremely intense ideology because it ruins your mind. - Charlie Munger
+* When it is dark enough, you can see the stars. - Ralph Waldo Emerson
 
 **Problem solving**
 * The Feynman Algorithm: Write down the problem. Think real hard. Write down the solution.
@@ -25,6 +24,9 @@
 * You can know the name of that bird in all the languages of the world, but when you're finished, you'll know absolutely nothing whatever about the bird. You'll only know about humans in different places, and what they call the bird. ... I learned very early the difference between knowing the name of something and knowing something. - Feynman
 * Real knowledge is knowing that you don't know anything. - Charlie Munger
 * Keep it simple. - Charlie Munger
+
+**Attitude**
+* Avoid extremely intense ideology because it ruins your mind. - Charlie Munger
 
 **Biology**
 * I can’t be as confident about computer science as I can about biology. Biology easily has 500 years of exciting problems to work on. It’s at that level. -- Donald Knuth
