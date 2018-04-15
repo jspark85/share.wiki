@@ -8,6 +8,8 @@
 * [ICSD](https://icsd.fiz-karlsruhe.de/search/index.xhtml;jsessionid=371093E73DF774FE6131C671C532B413)
 * [ICSD, KISTI](http://icsd.kisti.re.kr/first.jsp)
 * [Citrination](https://citrination.com/users/sign_in)
+
+**Space groups**
 * [Understanding and denoting space groups](https://bruceravel.github.io/demeter/artug/atoms/space.html)
 * [cctbx](http://cci.lbl.gov/cctbx/index.html)
 * [International Tables for Crystallography Symmetry database](http://it.iucr.org/resources/symmetrydatabase/)
