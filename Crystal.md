@@ -16,3 +16,6 @@
 
 **Reciprocal space**
 * [SeeK-path](https://www.materialscloud.org/work/tools/seekpath)
+
+**Tools**
+* [Crystallographic software list](https://www.iucr.org/resources/other-directories/software?result_42405_result_page=C)
