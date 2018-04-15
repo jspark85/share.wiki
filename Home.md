@@ -36,6 +36,8 @@ List of useful links and tips maintained by [Dr Ji-Sang Park](https://sites.goog
 * [LaTex](https://github.com/jspark85/share/wiki/LaTex)
 * [UNIX](https://github.com/jspark85/share/wiki/UNIX)
 * [Python](https://github.com/jspark85/share/wiki/Python)
+* [Pymatgen](https://github.com/jspark85/share/wiki/pymatgen)
+* [matplotlib](https://github.com/jspark85/share/wiki/matplotlib)
 * [VASP](https://github.com/jspark85/share/wiki/VASP)
 * [VESTA](https://github.com/jspark85/share/wiki/VESTA)
 * [WANNIER90](https://github.com/jspark85/share/wiki/WANNIER90)
