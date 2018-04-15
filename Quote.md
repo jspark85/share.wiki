@@ -24,3 +24,8 @@
 * Keep it simple. - Charlie Munger
 * Avoid extremely intense ideology because it ruins your mind. - Charlie Munger
 * Plans are worthless, but planning is everything. Dwight D. Eisenhower
+* If we are honest — and scientists have to be — we must admit that religion is a jumble of false assertions, with no basis in reality. The very idea of God is a product of the human imagination. -- Paul Dirac
+* The underlying physical laws necessary for the mathematical theory of a large part of physics and the whole of chemistry are thus completely known, and the difficulty is only that the exact application of these laws leads to equations much too complicated to be soluble. It therefore becomes desirable that approximate practical methods of applying quantum mechanics should be developed, which can lead to an explanation of the main features of complex atomic systems without too much computation. -- Paul Dirac
+* The aim of science is to make difficult things understandable in a simpler way; the aim of poetry is to state simple things in an incomprehensible way. The two are incompatible. -- Paul Dirac
+* God used beautiful mathematics in creating the world. -- Paul Dirac
+* The behavior of large and complex aggregates of elementary particles, it turns out, is not to be understood in terms of simple extrapolation of the properties of a few particles. Instead, at each level of complexity entirely new properties appear, and the understanding of the new bevaviors requires research which I think is as fundamental in its nature as any other -- P. W. Anderson
