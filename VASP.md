@@ -19,7 +19,7 @@
     4  4  4        ! grid
     0. 0. 0.       ! shift
 
-**PARCHG**
+**INCAR for getting PARCHG files**
 
     LPARD = .TRUE.
     IBAND = Number(s)
