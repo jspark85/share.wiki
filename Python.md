@@ -106,7 +106,7 @@
     import pymatgen as mg
     structure = mg.Structure.from_file("POSCAR") 
 
-#structure
+**Structure**
 
     x = mg.symmetry.bandstructure.HighSymmKpath(structure)
     #import pprint
@@ -116,3 +116,10 @@
     for i in range(len(kpt)):
         for j in range(len(kpt[i])-1):
             print(kpt[i][j], ' '.join(map(str,kpts[kpt[i][j]])), kpt[i][j+1], ' '.join(map(str,kpts[kpt[i][j+1]])))
+
+**Supercell** 
+
+    import pymatgen as mg
+    structure = mg.Structure.from_file("POSCAR") 
+    structure.make_supercell([1, 2, 1])
+    structure.to(filename="POSCAR",coords_are_cartesian=True)
