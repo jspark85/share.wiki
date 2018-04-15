@@ -63,7 +63,7 @@
     ax.xaxis.set_label_position('top')
     ax.yaxis.set_label_position('right')
 
-**Title **
+**Title**
 
     plt.title('Times New Roman',size=20)
 
