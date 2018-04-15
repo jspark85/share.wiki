@@ -102,7 +102,6 @@
 
 **Pymatgen**
 
-    Special k-points
     import pymatgen as mg
     structure = mg.Structure.from_file("POSCAR") 
 
