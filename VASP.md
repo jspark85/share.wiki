@@ -11,6 +11,14 @@
     0 0 0
     0.25 0.25 0.25
 
+**KPOINTS**
+
+    KPOINTS
+    0              ! 0 = automatic generation
+    Gamma          ! Gamma vs Monkhorst
+    4  4  4        ! grid
+    0. 0. 0.       ! shift
+
 **PARCHG**
 
     LPARD = .TRUE.
