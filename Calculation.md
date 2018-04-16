@@ -24,6 +24,9 @@ Materials Properties and Functions](https://th.fhi-berlin.mpg.de/th/Meetings/DFT
 * [Critic2](https://github.com/aoterodelaroza/critic2)
 * [Calculation of vibrational (IR) intensities in VASP 5.*](http://homepage.univie.ac.at/david.karhanek/downloads.html)
 * [Tutorials](https://cms.mpi.univie.ac.at/wiki/index.php/Category:Tutorials) bulk calculations, hybrid calculation, optical properties, GW, and so on.
+* Benchmark [VASP on Cray XC-40 Beskow: Preliminary Benchmark Results](https://www.nsc.liu.se/~pla/blog/2015/01/13/vaspstudy-crayxc40/)
+* [NBANDSO and NBANDSV](https://cms.mpi.univie.ac.at/vasp/vasp/NBANDSO_NBANDSV.html)
+* [molphys.org/VASP](http://molphys.org/VASP/)
 
 **WANNIER90**
 * [Wannier90 User Guide](http://www.wannier.org/user_guide.html)
