@@ -44,6 +44,9 @@
 **Technology**
 * What good is a newborn baby? - Faraday ([New Scientist](https://www.newscientist.com/article/mg20727771-100-zeros-to-heroes-whats-the-use-of-electricity/))
 
+**Statistics**
+* While the individual man is an insoluble puzzle, in the aggregate he becomes a mathematical certainty.  You can, for example, never foretell what any one man will be up to, but you can say with precision what an average number will be up to.  Individuals vary, but percentages remain constant.  So says the statistician. -- Arthur Conan Doyle
+
 **Administration**
 * Hire for Attitude, Train for Skill - Southwest
 * You cannot teach a man anything; you can only help him discover it in himself. - Galileo
