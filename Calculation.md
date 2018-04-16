@@ -5,6 +5,13 @@ Materials Properties and Functions](https://th.fhi-berlin.mpg.de/th/Meetings/DFT
 * [2018 ICTP/Psi-k/CECAM School on Electron-Phonon Physics from First Principles](http://epw.org.uk/Documentation/School2018)
 * [Materials by Computational Design – A Bottom Up Approach, Anderson Janotti](https://pdfs.semanticscholar.org/presentation/9b00/e5fcfa1151738635a33ac0522cbc8a10015f.pdf)
 
+**Papers**
+* The Journal of Chemical Physics 140, 18A201 (2014) [Editorial: Reflections on fifty years of density functional theory](https://aip.scitation.org/doi/full/10.1063/1.4870815)
+* The Journal of Chemical Physics 140, 18A301 (2014) [Perspective: Fifty years of density-functional theory in chemical physics](https://doi.org/10.1063/1.4869598)
+* The Journal of Chemical Physics 140, 18A509 (2014) [Towards a systematic way to correct density functional approximations](https://doi.org/10.1063/1.4865940)
+* The Journal of Chemical Physics 140, 18A513 (2014) [Self-interaction corrections in density functional theory](https://doi.org/10.1063/1.4866996)
+* The Journal of Chemical Physics 140, 18A540 (2014) [Fundamental gaps with approximate density functionals: The derivative discontinuity revealed from ensemble considerations](https://doi.org/10.1063/1.4871462)
+
 **VASP**
 * [VASP homepage](https://www.vasp.at/)
 * [VASP Manual](http://cms.mpi.univie.ac.at/vasp/vasp/vasp.html)
