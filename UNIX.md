@@ -1,3 +1,11 @@
+**Folder**
+
+* echo $HOME
+
+**pipe**
+
+* find . -name vasprun.xml | xargs rm
+
 **Sorting**
 
 * ls -ltr
@@ -7,6 +15,18 @@
 * sort -rk 2n
 * sort +1 filename
 * sort -u filename
+
+**Count**
+
+* wc -l
+* wc -w
+* wc -c
+
+**Cut and paste**
+
+* cut -c 1-2 POSCAR
+* cut -d ' ' -f 1 POSCAR
+* paste -d ' ' A B
 
 **Weather**
 
