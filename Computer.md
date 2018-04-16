@@ -12,3 +12,7 @@
 * [jupyter](http://jupyter.org/index.html)
 * [생활코딩 Python & Ruby](https://opentutorials.org/course/1750)
 * [Python 3 Cheat Sheet](https://perso.limsi.fr/pointal/_media/python:cours:mementopython3-english.pdf)
+
+** FileZilla**
+* [SFTP using SSH2: Key based authentication](https://wiki.filezilla-project.org/Howto)
+* [How to connect to sftp in filezilla using private key](https://askubuntu.com/questions/697439/how-to-connect-to-sftp-in-filezilla-using-private-key)
