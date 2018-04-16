@@ -19,4 +19,4 @@
     import pymatgen as mg
     structure = mg.Structure.from_file("POSCAR") 
     structure.make_supercell([1, 2, 1])
-    structure.to(filename="POSCAR",coords_are_cartesian=True)
+    structure.to(filename="POSCAR")
