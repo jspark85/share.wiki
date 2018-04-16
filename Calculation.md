@@ -29,6 +29,7 @@ Materials Properties and Functions](https://th.fhi-berlin.mpg.de/th/Meetings/DFT
 * [molphys.org/VASP](http://molphys.org/VASP/)
 * [How can I relax an Orthorhombic structure using vasp?](https://www.researchgate.net/post/How_can_I_relax_an_Orthorhombic_structure_using_vasp)
 * [Bandgap of Si in GW](http://cms.mpi.univie.ac.at/wiki/index.php/Bandgap_of_Si_in_GW)
+* [A general recipe to calculate ACFDT-RPA total energies](http://cms.mpi.univie.ac.at/vasp/vasp/general_recipe_calculate_ACFDT_RPA_total_energies.html)
 
 **WANNIER90**
 * [Wannier90 User Guide](http://www.wannier.org/user_guide.html)
