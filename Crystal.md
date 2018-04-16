@@ -18,5 +18,9 @@
 * [SeeK-path](https://www.materialscloud.org/work/tools/seekpath)
 * [High-throughput electronic band structure calculations: Challenges and tools](https://www.sciencedirect.com/science/article/pii/S0927025610002697)
 
+**X-ray diffraction**
+* [Lorentz–polarization correction](http://reference.iucr.org/dictionary/Lorentz%E2%80%93polarization_correction)
+* [POWDER X-RAY DIFFRACTION II – DIFFRACTION](http://www.gsc.dicp.ac.cn/down/jx/2011/2011.5.23/2-Diffraction-A.pdf)
+
 **Tools**
 * [Crystallographic software list](https://www.iucr.org/resources/other-directories/software?result_42405_result_page=C)
