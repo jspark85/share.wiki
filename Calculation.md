@@ -62,3 +62,4 @@ Materials Properties and Functions](https://th.fhi-berlin.mpg.de/th/Meetings/DFT
 * Lattice matching [ELS](https://github.com/keeeto/ElectronicLatticeMatch)
 * [Pseudo Dojo](http://www.pseudo-dojo.org/)
 * [CASM: A Clusters Approach to Statistical Mechanics](https://github.com/prisms-center/CASMcode)
+* [QUIP](http://libatoms.github.io/QUIP/index.html)
