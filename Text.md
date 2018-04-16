@@ -31,6 +31,7 @@
 
 **Advice**
 * P. Kamat, [How to write an effective how to write an effective research paper](https://www3.nd.edu/~pkamat/pdf/researchpaper.pdf)
+* [수학 글쓰기](http://www.math.snu.ac.kr/~kye/others/math_writing.html)
 
 **Submission**
 * [Applied Physics Letters](https://apl.peerx-press.org/cgi-bin/main.plex)
