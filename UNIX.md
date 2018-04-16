@@ -1,3 +1,7 @@
+**dos<->unix**
+* unix2dos
+* dos2unix
+
 **Folder**
 
 * echo $HOME
@@ -5,6 +9,12 @@
 **pipe**
 
 * find . -name vasprun.xml | xargs rm
+* find . | xargs touch
+
+**History**
+
+* !grep
+* !cd
 
 **Sorting**
 
