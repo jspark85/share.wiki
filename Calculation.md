@@ -27,6 +27,8 @@ Materials Properties and Functions](https://th.fhi-berlin.mpg.de/th/Meetings/DFT
 * Benchmark [VASP on Cray XC-40 Beskow: Preliminary Benchmark Results](https://www.nsc.liu.se/~pla/blog/2015/01/13/vaspstudy-crayxc40/)
 * [NBANDSO and NBANDSV](https://cms.mpi.univie.ac.at/vasp/vasp/NBANDSO_NBANDSV.html)
 * [molphys.org/VASP](http://molphys.org/VASP/)
+* [How can I relax an Orthorhombic structure using vasp?](https://www.researchgate.net/post/How_can_I_relax_an_Orthorhombic_structure_using_vasp)
+* [Bandgap of Si in GW](http://cms.mpi.univie.ac.at/wiki/index.php/Bandgap_of_Si_in_GW)
 
 **WANNIER90**
 * [Wannier90 User Guide](http://www.wannier.org/user_guide.html)
@@ -73,3 +75,4 @@ Materials Properties and Functions](https://th.fhi-berlin.mpg.de/th/Meetings/DFT
 * [Pseudo Dojo](http://www.pseudo-dojo.org/)
 * [CASM: A Clusters Approach to Statistical Mechanics](https://github.com/prisms-center/CASMcode)
 * [QUIP](http://libatoms.github.io/QUIP/index.html)
+* [DDEC Atomic Charges](https://sourceforge.net/projects/ddec/)
