@@ -16,6 +16,7 @@
 
 **Reciprocal space**
 * [SeeK-path](https://www.materialscloud.org/work/tools/seekpath)
+* [High-throughput electronic band structure calculations: Challenges and tools](https://www.sciencedirect.com/science/article/pii/S0927025610002697)
 
 **Tools**
 * [Crystallographic software list](https://www.iucr.org/resources/other-directories/software?result_42405_result_page=C)
