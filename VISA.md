@@ -10,8 +10,8 @@
 * [Visa processing times](https://visa-processingtimes.homeoffice.gov.uk/y/united-states/points-based-system-visas/pbs-tier-2)
 * [영국 장기 비자 신청자에 대한 입국 전 결핵 검사 시행](https://www.gov.uk/government/world-location-news/pre-entry-tb-screening-in-south-korea-for-long-term-uk-visas.ko)
 * [Tuberculosis tests for visa applicants](https://www.gov.uk/tb-test-visa)
-* [Tuberculosis test for a UK visa: clinics in South Korea](https://www.gov.uk/government/publications/tuberculosis-test-for-a-uk-visa-clinics-in-south-korea)
 * [Tuberculosis testing in South Korea](https://www.gov.uk/government/publications/tuberculosis-test-for-a-uk-visa-clinics-in-south-korea/tuberculosis-testing-in-south-korea)
+* [Tuberculosis test for a UK visa: clinics in South Korea](https://www.gov.uk/government/publications/tuberculosis-test-for-a-uk-visa-clinics-in-south-korea)
 
 **USA**
 
