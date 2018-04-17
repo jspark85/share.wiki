@@ -13,6 +13,8 @@
 * [Understanding and denoting space groups](https://bruceravel.github.io/demeter/artug/atoms/space.html)
 * [cctbx](http://cci.lbl.gov/cctbx/index.html)
 * [International Tables for Crystallography Symmetry database](http://it.iucr.org/resources/symmetrydatabase/)
+* [AMPLIMODES: Symmetry mode analysis](http://www.cryst.ehu.es/cryst/amplimodes.html)
+* [SYMMODES - Symmetry Modes](http://www.cryst.ehu.es/cryst/symmodes.html)
 
 **Reciprocal space**
 * [SeeK-path](https://www.materialscloud.org/work/tools/seekpath)
