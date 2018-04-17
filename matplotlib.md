@@ -85,3 +85,7 @@
 **font**
 
     families = ['serif', 'sans-serif', 'cursive', 'fantasy', 'monospace']
+
+**adjust**
+
+    subplots_adjust(left=None, bottom=None, right=None, top=None, wspace=None, hspace=None)
