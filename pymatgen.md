@@ -3,7 +3,7 @@
     import pymatgen as mg
     structure = mg.Structure.from_file("POSCAR") 
 
-**Structure**
+**Electronic Band Structure**
 
     x = mg.symmetry.bandstructure.HighSymmKpath(structure)
     #import pprint
