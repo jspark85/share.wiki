@@ -10,9 +10,12 @@
 * Rev. Mod. Phys. 82, 427 (2010). [Colloquium: Structural, electronic, and transport properties of silicon nanowires](https://journals.aps.org/rmp/abstract/10.1103/RevModPhys.82.427)
 * Journal of Vacuum Science & Technology A: Vacuum, Surfaces, and Films 31, 050821 (2013). [Band offsets, Schottky barrier heights, and their effects on electronic devices](https://avs.scitation.org/doi/10.1116/1.4818426)
 
-**Review papers (Semiconductor, others)**
+**Review papers (Semiconductor, superconductor)**
 
 * Rev. Mod. Phys. 36, 240 (1964). [The Existence of a Superconducting State in Semiconductors](https://journals.aps.org/rmp/abstract/10.1103/RevModPhys.36.240)
+
+**Review papers (Semiconductor, magnetism)**
+
 * Rev. Mod. Phys. 40, 812 (1968). [Localization of Electrons in Impure Semiconductors by a Magnetic Field](https://journals.aps.org/rmp/abstract/10.1103/RevModPhys.40.812)
 * Rev. Mod. Phys. 78, 809 (2006). [Theory of ferromagnetic (III,Mn)V semiconductors](https://journals.aps.org/rmp/abstract/10.1103/RevModPhys.78.809)
 * Rev. Mod. Phys. 86, 187 (2014). [Dilute ferromagnetic semiconductors: Physics and spintronic structures](https://journals.aps.org/rmp/abstract/10.1103/RevModPhys.86.187)
