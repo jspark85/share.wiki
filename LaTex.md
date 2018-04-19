@@ -14,6 +14,7 @@
 
     \begin{figure}
     \includegraphics[width=\columnwidth]{filename}
+    \includegraphics[width=1.5\columnwidth]{fig3.png}
     \caption{\label{fig:1} }
     \end{figure}
 
