@@ -53,7 +53,7 @@
 
 **Title**
 
-    plt.title('Times New Roman',size=20)
+    plt.title('Times New Roman',size=20,loc='left')
 
 **Show and Save**
 
