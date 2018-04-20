@@ -20,3 +20,11 @@
     structure = mg.Structure.from_file("POSCAR") 
     structure.make_supercell([1, 2, 1])
     structure.to(filename="POSCAR")
+
+**Symmetry**
+
+    import pymatgen as mg
+    x = mg.Structure.from_file("CONTCAR")
+    y = mg.symmetry.analyzer.SpacegroupAnalyzer(x)
+    z = y.get_refined_structure()
+    z.to(filename="CONTCAR_sym",fmt='poscar')
