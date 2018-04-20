@@ -26,5 +26,6 @@
     import pymatgen as mg
     x = mg.Structure.from_file("CONTCAR")
     y = mg.symmetry.analyzer.SpacegroupAnalyzer(x)
+    #z = y.get_symmetrized_structure()
     z = y.get_refined_structure()
     z.to(filename="CONTCAR_sym",fmt='poscar')
