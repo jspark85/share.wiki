@@ -6,6 +6,7 @@
 **Solar cell simulation**
 * [Solcore](https://github.com/dalonsoa/solcore5)
 * [AFORS-HET: numerical simulation of Solar Cells and Measurements](https://www.helmholtz-berlin.de/forschung/oe/ee/si-pv/projekte/asicsi/afors-het/index_en.html)
+* [PV LIGHTHOUSE](https://www.pvlighthouse.com.au/calculators)
 
 **Growth**
 * [How Atomic Layer Deposition Works](https://semiengineering.com/a-look-at-atomic-layer-deposition-2/)
