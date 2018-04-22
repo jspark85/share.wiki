@@ -19,11 +19,15 @@
 * [NREL Efficiency Chart](https://www.nrel.gov/pv/assets/images/efficiency-chart.png)
 
 **Applications**
-* [Wearables](https://spectrum.ieee.org/energywise/energy/renewables/stretchy-waterproof-solar-cells-to-power-wearables?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+IeeeSpectrum+%28IEEE+Spectrum%29)
-* [Solar power plant (e.g. Dubai)](https://www.thenational.ae/business/abu-dhabi-plant-to-produce-region-s-cheapest-electricity-from-solar-1.29977)
-* [Home solar panels and battery storage (e.g. IKEA)](https://www.ikea.com/gb/en/ikea/solar-panels/)
-* [Mobile Solar chargers (AMAZON)](https://www.amazon.co.uk/solar-phone-chargers/b?ie=UTF8&node=1340852031)
-* [Road surface made of solar panels](https://www.wired.com/2014/05/solar-road/)
-* [Wall of solar panels?](http://fortune.com/2017/06/23/fact-checking-donald-trump-solar-powered-wall/)
 * [Scienctific American (2017) Sphere Made to Redefine Kilogram Has Purest Silicon Ever Created](https://www.scientificamerican.com/article/sphere-made-to-redefine-kilogram-has-purest-silicon-ever-created/)
 * [How AI Impacts Memory Systems](https://semiengineering.com/how-ai-impacts-memory-systems/)
+
+**Why Solar?**
+
+* [Tired of waiting for electricity in Puerto Rico, man builds his own solar power system](https://edition.cnn.com/2018/04/19/us/puerto-rico-solar-power-grid-trnd/index.html?sr=twCNN041918puerto-rico-solar-power-grid-trnd0630PMVODtop)
+* [Wall of solar panels?](http://fortune.com/2017/06/23/fact-checking-donald-trump-solar-powered-wall/)
+* [Home solar panels and battery storage (e.g. IKEA)](https://www.ikea.com/gb/en/ikea/solar-panels/)
+* [Mobile Solar chargers (AMAZON)](https://www.amazon.co.uk/solar-phone-chargers/b?ie=UTF8&node=1340852031)
+* [Solar power plant (e.g. Dubai)](https://www.thenational.ae/business/abu-dhabi-plant-to-produce-region-s-cheapest-electricity-from-solar-1.29977)
+* [Wearables](https://spectrum.ieee.org/energywise/energy/renewables/stretchy-waterproof-solar-cells-to-power-wearables?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+IeeeSpectrum+%28IEEE+Spectrum%29)
+* [Road surface made of solar panels](https://www.wired.com/2014/05/solar-road/)
