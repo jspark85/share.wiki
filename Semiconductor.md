@@ -24,6 +24,7 @@
 
 **Why Solar?**
 
+* [Global Warming: Earth Day and the Hockey Stick: A Singular Message](https://blogs.scientificamerican.com/observations/earth-day-and-the-hockey-stick-a-singular-message/?utm_source=twitter&utm_medium=social&utm_campaign=sa-editorial-social&utm_content=link-post&utm_term=sustainability_blog_text_free&sf187410215=1)
 * [Tired of waiting for electricity in Puerto Rico, man builds his own solar power system](https://edition.cnn.com/2018/04/19/us/puerto-rico-solar-power-grid-trnd/index.html?sr=twCNN041918puerto-rico-solar-power-grid-trnd0630PMVODtop)
 * [Wall of solar panels?](http://fortune.com/2017/06/23/fact-checking-donald-trump-solar-powered-wall/)
 * [Home solar panels and battery storage (e.g. IKEA)](https://www.ikea.com/gb/en/ikea/solar-panels/)
