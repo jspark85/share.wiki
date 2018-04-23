@@ -34,5 +34,8 @@
 * [Scientific American Podcasts](https://www.scientificamerican.com/podcasts/)
 * [Spectrum IEEE](https://spectrum.ieee.org/)
 
+**Condensed Matter Physics**
+* [Resta, Geometry and Topology in Electronic Structure Theory  2013-2014](http://www-dft.ts.infn.it/~resta/gtse/)
+
 **Academia**
 * [List of academic ranks](https://en.wikipedia.org/wiki/List_of_academic_ranks)
