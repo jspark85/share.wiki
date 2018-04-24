@@ -45,3 +45,18 @@
 * Rev. Mod. Phys. 86, 253 (2014). [First-principles calculations for point defects in solids](https://journals.aps.org/rmp/abstract/10.1103/RevModPhys.86.253)
 * J. Appl. Phys. 119, 181101 (2016). [Tutorial: Defects in semiconductors—Combining experiment and theory](https://aip.scitation.org/doi/10.1063/1.4948245)
 * J. Appl. Phys. 123, 161561 (2018). [Tutorial: Novel properties of defects in semiconductors revealed by their vibrational spectra](https://aip.scitation.org/doi/10.1063/1.5011036)
+
+**Thesis**
+
+* [The Institute for Microelectronics](http://www.iue.tuwien.ac.at/index.php?id=phd)
+* [Sergey Smirnov, Physical Modeling of Electron Transport in Strained Silicon and Silicon-Germanium](http://www.iue.tuwien.ac.at/phd/smirnov/)
+* [Stephan-Enzo Ungersböck, Advanced Modeling of Strained CMOS Technology](http://www.iue.tuwien.ac.at/phd/ungersboeck/)
+* [Robert Entner, Modeling and Simulation of Negative Bias Temperature Instability](http://www.iue.tuwien.ac.at/phd/entner/)
+* [Siddhartha Dhar, Analytical Mobility Modeling for Strained Silicon-Based Devices](http://www.iue.tuwien.ac.at/phd/dhar/)
+* [THOMAS WINDBACHER, Engineering Gate Stacks for Field-Effect Transistors](http://www.iue.tuwien.ac.at/phd/windbacher/)
+* [Stanislav Vitanov, Simulation of High Electron Mobility Transistors](http://www.iue.tuwien.ac.at/phd/vitanov/)
+* [Philipp Hehenberger, Advanced Characterization of the Bias Temperature Instability](http://www.iue.tuwien.ac.at/phd/hehenberger/)
+* [WOLFGANG GÖS, Hole Trapping and the Negative Bias Temperature Instability](http://www.iue.tuwien.ac.at/phd/goes/)
+* [Ivan Starkov, Comprehensive Physical Modeling of Hot-Carrier Induced Degradation](http://www.iue.tuwien.ac.at/phd/starkov/)
+* [Dmitry Osintsev, Modeling Spintronic Effects in Silicon](http://www.iue.tuwien.ac.at/phd/osintsev/)
+* [Raffaele Alberto Coppeta, Dislocation Modeling in III-Nitrides](http://www.iue.tuwien.ac.at/phd/coppeta/)
