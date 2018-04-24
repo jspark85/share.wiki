@@ -46,7 +46,7 @@
 * J. Appl. Phys. 119, 181101 (2016). [Tutorial: Defects in semiconductors—Combining experiment and theory](https://aip.scitation.org/doi/10.1063/1.4948245)
 * J. Appl. Phys. 123, 161561 (2018). [Tutorial: Novel properties of defects in semiconductors revealed by their vibrational spectra](https://aip.scitation.org/doi/10.1063/1.5011036)
 
-**Thesis**
+**Thesis (Semiconductors)**
 
 * [The Institute for Microelectronics](http://www.iue.tuwien.ac.at/index.php?id=phd)
 * [Sergey Smirnov, Physical Modeling of Electron Transport in Strained Silicon and Silicon-Germanium](http://www.iue.tuwien.ac.at/phd/smirnov/)
