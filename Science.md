@@ -20,6 +20,7 @@
 * [The Feynman Lectures on Physics](http://www.feynmanlectures.caltech.edu/)
 * [The Nobel Prizes in Physics](https://www.nobelprize.org/nobel_prizes/physics/laureates/)
 * [Astronomy Picture of the Day](https://apod.nasa.gov/apod/astropix.html)
+* [임경순, 현대물리학의 선구자](http://www.kps.or.kr/1410)
 
 **Chemistry**
 * [Oxidation states](https://en.wikipedia.org/wiki/List_of_oxidation_states_of_the_elements)
