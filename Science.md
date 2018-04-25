@@ -16,6 +16,9 @@
 * [RSC Periodic Table](http://www.rsc.org/periodic-table)
 * [Wikipedia Periodic Table](https://en.wikipedia.org/wiki/Periodic_table)
 
+**Materials**
+* [Critical Raw Materials](http://ec.europa.eu/growth/sectors/raw-materials/specific-interest/critical_nl)
+
 **Physics** 
 * [The Feynman Lectures on Physics](http://www.feynmanlectures.caltech.edu/)
 * [The Nobel Prizes in Physics](https://www.nobelprize.org/nobel_prizes/physics/laureates/)
