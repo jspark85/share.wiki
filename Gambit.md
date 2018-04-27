@@ -5,6 +5,9 @@
 * [PRL (2009) Editorial: Is PRL Too Large to Have an ‘‘Impact’’?](https://journals.aps.org/edannounce/PhysRevLett.102.060001)
 * [Chicken chicken chicken](https://www.youtube.com/watch?v=yL_-1d9OSdk&t=163s)
 
+**North Korea**
+* [논문으로 살펴본 북한 과학의 현재](http://m.news.naver.com/read.nhn?mode=LSD&sid1=105&oid=584&aid=0000000764)
+
 **Group management**
 * [A group handbook](https://hackingmaterials.com/2017/01/08/our-group-handbook/)
 
