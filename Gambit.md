@@ -17,18 +17,21 @@
 
 **Ten Simple Rules**
 * [Ten Simple Rules](http://collections.plos.org/ten-simple-rules)
+* [Ten Simple Rules to Win a Nobel Prize](http://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1004084)
+* [Ten Simple Rules for Editing Wikipedia](http://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1000941)
+* [Ten Simple Rules for Lifelong Learning, According to Hamming](http://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1004020)
+
+**Ten Simple Rules (IT)**
+* [Ten simple rules for biologists learning to program](http://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1005871)
+* [Ten Simple Rules for Taking Advantage of Git and GitHub](http://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1004947)
 
 **Ten Simple Rules (Research)**
 * [Ten Simple Rules for Doing Your Best Research, According to Hamming](http://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.0030213)
-* [Ten simple rules for biologists learning to program](http://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1005871)
-* [Ten Simple Rules for Taking Advantage of Git and GitHub](http://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1004947)
 * [Ten Simple Rules for a Successful Cross-Disciplinary Collaboration](http://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1004214)
-* [Ten Simple Rules for Lifelong Learning, According to Hamming](http://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1004020)
-* [Ten Simple Rules for Editing Wikipedia](http://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1000941)
 * [Ten Simple Rules To Combine Teaching and Research](http://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1000358)
 * [Ten Simple Rules for a Successful Collaboration](http://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.0030044)
 
-**Ten Simple Rules (Paper)**
+**Ten Simple Rules (Writing)**
 * [Ten simple rules to consider regarding preprint submission](http://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1005473)
 * [Ten simple rules for structuring papers](http://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1005619)
 * [Ten simple rules for writing a response to reviewers](http://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1005730)
@@ -39,8 +42,6 @@
 * [Ten Simple Rules for Writing a Literature Review](http://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1003149)
 * [Ten Simple Rules for Reviewers](http://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.0020110)
 * [Ten Simple Rules for Getting Published](http://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.0010057)
-
-**Ten Simple Rules (Grant)**
 * [Ten Simple Rules for Getting Grants](http://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.0020012)
 
 **Ten Simple Rules (Conference)**
@@ -53,7 +54,6 @@
 * [Ten Simple Rules for Finishing Your PhD](http://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1003954)
 * [Ten Simple Rules for Selecting a Postdoctoral Position](http://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.0020121)
 * [Ten Simple Rules for Writing a Postdoctoral Fellowship](http://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1004934)
-* [Ten Simple Rules to Win a Nobel Prize](http://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1004084)
 * [Ten Simple Rules for Approaching a New Job](http://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1003660)
 * [Ten Simple Rules for Choosing between Industry and Academia](http://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1000388)
 
