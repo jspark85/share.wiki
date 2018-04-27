@@ -14,7 +14,6 @@ List of useful links and tips maintained by [Dr Ji-Sang Park](https://sites.goog
 * [Presentation](https://github.com/jspark85/share/wiki/Presentation)
 * [Grant](https://github.com/jspark85/share/wiki/Grant)
 * [Application](https://github.com/jspark85/share/wiki/Application)
-* [Advices](https://github.com/jspark85/share/wiki/advices)
 
 **Code**
 * [Computer](https://github.com/jspark85/share/wiki/Computer)
@@ -22,6 +21,7 @@ List of useful links and tips maintained by [Dr Ji-Sang Park](https://sites.goog
 
 **Teaching**
 * [Teaching](https://github.com/jspark85/share/wiki/Teaching)
+* [Advices](https://github.com/jspark85/share/wiki/advices)
 
 **Living overseas**
 * [VISA: UK and USA](https://github.com/jspark85/share/wiki/VISA)
