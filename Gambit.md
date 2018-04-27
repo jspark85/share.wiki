@@ -14,3 +14,6 @@
 * [(2011) Can apparent superluminal neutrino speeds be explained as a quantum weak measurement?](https://arxiv.org/abs/1110.2832)
 * [(2012) The Power of Kawaii: Viewing Cute Images Promotes a Careful Behavior and Narrows Attentional Focus](http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0046362)
 * [Susan E. Hough (2018) Do Large (Magnitude  ≥8 ) Global Earthquakes Occur on Preferred Days of the Calendar Year or Lunar Cycle?](https://pubs.geoscienceworld.org/ssa/srl/article/525827/do-large-magnitude-8-global-earthquakes-occur-on)
+
+**CV**
+* [Lower-Rated Publications Do Lower Academics’ Judgments of Publication Lists: Evidence from a Survey Experiment of Economists](https://www.sciencedirect.com/science/article/pii/S016748701830059X?via%3Dihub)
