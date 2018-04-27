@@ -61,4 +61,4 @@
 
 **nohup**
 
-nohup mpirun -np 36 ~/bin/vasp_std &
+* nohup mpirun -np 36 ~/bin/vasp_std &
