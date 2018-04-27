@@ -1,3 +1,7 @@
+**backup**
+
+* mkdir temp ; cp POSCAR CONTCAR OUTCAR INCAR KPOINTS temp 
+
 **POSCAR**
 
     Si
