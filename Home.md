@@ -1,8 +1,9 @@
 List of useful links and tips maintained by [Dr Ji-Sang Park (박지상)](https://sites.google.com/site/jsparkphys/).
-* Royal Society - Shooter International Fellow
-* Imperial College London (ICL), London SW7 2AZ, UK. 
-* (January 2018 - January 2020)
-
+* Royal Society - Shooter International Fellow, Imperial College London (ICL), London SW7 2AZ, UK. (January 2018 - January 2020)
+* [Google Scholar](https://scholar.google.com/citations?hl=en&user=ZCmm3y8AAAAJ)
+* [ResearcherID](http://www.researcherid.com/ProfileView.action?returnCode=ROUTER.Success&Init=Yes&SrcApp=CR&queryString=KG0UuZjN5WlnUgQXxhsj4ZvSZ%252FheSjFB84k%252BD3yaEI0%253D&SID=E3nypYtBfwdEb6NhuAD)
+* [ResearchGate](https://www.researchgate.net/profile/Ji_Sang_Park)
+* [arXiv](https://arxiv.org/find/all/1/au:+park_Ji_sang/0/1/0/all/0/1?skip=0&query_id=813b43a1c40f4a0c)
 
 **Science**
 * [General Science](https://github.com/jspark85/share/wiki/Science)
