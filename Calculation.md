@@ -60,24 +60,36 @@ Materials Properties and Functions](https://th.fhi-berlin.mpg.de/th/Meetings/DFT
 * [Zenodo](https://zenodo.org/)
 * [Nomad](https://nomad-repository.eu/)
 
-**miscellaneous**
+**Phonon**
+* [Installation of Phonopy using Conda](https://anaconda.org/conda-forge/phonopy)
+* Phonon [Phonopy](https://atztogo.github.io/phonopy/)
+* Phonon [Phono3py](https://atztogo.github.io/phono3py/)
+
+**Defect**
 * Chemical Potentials [cplap](https://github.com/jbuckeridge/cplap)
 * Defects [pylada](https://github.com/pylada/pylada-defects)
 * Fermi level [sc-fermi](https://github.com/jbuckeridge/sc-fermi)
+
+**Interface**
+* Lattice matching [ELS](https://github.com/keeeto/ElectronicLatticeMatch)
+
+**Electronic Structure**
 * Band Unfolding [BandUP: Band Unfolding code for Plane-wave based calculations](https://www.ifm.liu.se/theomod/compphys/band-unfolding/)
-* Structure [R.I.N.G.S.](http://rings-code.sourceforge.net/)
-* Structure [DiffPy](http://www.diffpy.org/)
-* Phonon [Phonopy](https://atztogo.github.io/phonopy/)
-* Phonon [Phono3py](https://atztogo.github.io/phono3py/)
-* [Installation of Phonopy using Conda](https://anaconda.org/conda-forge/phonopy)
+* [SUMO](http://sumo.readthedocs.io/en/latest/index.html)
+
+**Tight Binding**
 * Tight Binding [Python Tight Binding (PythTB)](http://www.physics.rutgers.edu/pythtb/)
 * Tight Binding [ight Binding Programs for Computing the Band Structure of Semiconductors](http://www.wag.caltech.edu/home/rpm/projects/tight-binding/)
+
+**Atomic Structure**
+* Structure [R.I.N.G.S.](http://rings-code.sourceforge.net/)
+* Structure [DiffPy](http://www.diffpy.org/)
+
+**miscellaneous**
 * [HenkelmanGroup](http://henkelmanlab.org/code/) vtst, bader, eon, tsase
-* Lattice matching [ELS](https://github.com/keeeto/ElectronicLatticeMatch)
 * [Pseudo Dojo](http://www.pseudo-dojo.org/)
 * [CASM: A Clusters Approach to Statistical Mechanics](https://github.com/prisms-center/CASMcode)
 * [QUIP](http://libatoms.github.io/QUIP/index.html)
 * [DDEC Atomic Charges](https://sourceforge.net/projects/ddec/)
 * [ELectron Spectroscopy Analysis](https://sites.google.com/site/elsaspectroscopy/)
 * [QEUSTAAL](http://www.questaal.org/)
-* [SUMO](http://sumo.readthedocs.io/en/latest/index.html)
