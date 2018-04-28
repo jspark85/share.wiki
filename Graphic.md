@@ -19,4 +19,6 @@
 **SUMO (VASP)**
 
 * export PATH="/Users/login_id/.local/bin:$PATH" [How to correctly add a path to PATH](https://unix.stackexchange.com/questions/26047/how-to-correctly-add-a-path-to-path)
-* [Usage](http://sumo.readthedocs.io/en/latest/sumo-dosplot.html)
+* [Website](http://sumo.readthedocs.io/en/latest/index.html)
+* sumo-dosplot --width 6 --height 6 --xmin -4 --xmax 6 --columns 1
+* sumo-optplot -b --xmax 6.5 --ymax 2000000
