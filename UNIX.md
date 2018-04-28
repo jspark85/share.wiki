@@ -62,3 +62,8 @@
 **nohup**
 
 * nohup mpirun -np 36 ~/bin/vasp_std &
+
+**pip**
+
+* [How to uninstall a package installed with pip install --user
+](https://stackoverflow.com/questions/33412974/how-to-uninstall-a-package-installed-with-pip-install-user)
