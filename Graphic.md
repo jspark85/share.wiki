@@ -19,3 +19,4 @@
 **SUMO (VASP)**
 
 * export PATH="/Users/login_id/.local/bin:$PATH" [How to correctly add a path to PATH](https://unix.stackexchange.com/questions/26047/how-to-correctly-add-a-path-to-path)
+* [Usage](http://sumo.readthedocs.io/en/latest/sumo-dosplot.html)
