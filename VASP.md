@@ -105,7 +105,3 @@ See [IALGO](https://cms.mpi.univie.ac.at/wiki/index.php/IALGO) and [ALGO](https:
     CLZ =  1
 
 * ALGO = Damped vs. Normal
-
-**SUMO**
-
-* export PATH="/Users/login_id/.local/bin:$PATH" [How to correctly add a path to PATH](https://unix.stackexchange.com/questions/26047/how-to-correctly-add-a-path-to-path)
