@@ -15,4 +15,7 @@
 * [Hex Color Codes](http://www.color-hex.com/)
 * [Scientific Journal and Sci-Fi Themed Color Palettes for ggplot2](https://cran.r-project.org/web/packages/ggsci/vignettes/ggsci.html)
 * [Web colors](https://en.wikipedia.org/wiki/Web_colors)
-* [RGB Color Codes Chart]()
+
+**SUMO (VASP)**
+
+* export PATH="/Users/login_id/.local/bin:$PATH" [How to correctly add a path to PATH](https://unix.stackexchange.com/questions/26047/how-to-correctly-add-a-path-to-path)
