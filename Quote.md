@@ -24,6 +24,7 @@
 * You can know the name of that bird in all the languages of the world, but when you're finished, you'll know absolutely nothing whatever about the bird. You'll only know about humans in different places, and what they call the bird. ... I learned very early the difference between knowing the name of something and knowing something. - Feynman
 * Real knowledge is knowing that you don't know anything. - Charlie Munger
 * Keep it simple. - Charlie Munger
+* There are no facts, only interpretations. - Friedrich Nietzsche
 
 **Attitude**
 * Avoid extremely intense ideology because it ruins your mind. - Charlie Munger
