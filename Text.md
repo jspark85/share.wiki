@@ -5,6 +5,8 @@
 * [CORPORA](https://corpus.byu.edu/)
 * [Google Translation](https://translate.google.com/)
 * [Grammarly](https://www.grammarly.com/)
+* [VOA](https://learningenglish.voanews.com/)
+* [영작문을 위한 유용한 웹사이트 모음](http://slownews.kr/21031)
 
 **Korean**
 * [물리학 용어집](http://abinitioskim.github.io/phys_ko/)
