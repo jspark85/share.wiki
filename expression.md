@@ -1,0 +1,1 @@
+* [@DynamicWebPaige, Favorite explanatory sentences](https://twitter.com/DynamicWebPaige/status/989009106039062528)
