@@ -1,4 +1,5 @@
 * [@DynamicWebPaige, Favorite explanatory sentences](https://twitter.com/DynamicWebPaige/status/989009106039062528)
+* [Academic Phrasebank](http://www.phrasebank.manchester.ac.uk)
 * [영어 논문작성시 자주쓰는 문장모음](http://www.ibric.org/myboard/read.php?Board=sori&id=172286)
 * [영어 논문 작성시 피해야 하는 표현들](https://essayreview.co.kr/%EC%98%81%EC%96%B4-%EB%85%BC%EB%AC%B8-%EC%9E%91%EC%84%B1%EC%8B%9C-%ED%94%BC%ED%95%B4%EC%95%BC-%ED%95%98%EB%8A%94-%ED%91%9C%ED%98%84%EB%93%A4/)
 * [영어논문 또는 리서치에 유용한 문장들 #2 (Phrases)](https://essayreview.co.kr/%EC%98%81%EC%96%B4%EB%85%BC%EB%AC%B8-%EB%98%90%EB%8A%94-%EB%A6%AC%EC%84%9C%EC%B9%98%EC%97%90-%EC%9C%A0%EC%9A%A9%ED%95%9C-%EB%AC%B8%EC%9E%A5%EB%93%A4-2-phrases/)
