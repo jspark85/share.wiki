@@ -15,6 +15,7 @@ List of useful links and tips maintained by [Dr Ji-Sang Park (박지상)](https:
 
 **Academia**
 * [Writing](https://github.com/jspark85/share/wiki/Text)
+* [Expression](https://github.com/jspark85/share/wiki/expression)
 * [Visualization](https://github.com/jspark85/share/wiki/Graphic)
 * [Presentation](https://github.com/jspark85/share/wiki/Presentation)
 * [Grant](https://github.com/jspark85/share/wiki/Grant)
