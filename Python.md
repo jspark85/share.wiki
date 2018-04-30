@@ -13,4 +13,11 @@
 **Grid**
 * linspace(2,3,num=5) vs. linspace(2,3,num=5,endpoint=False)
 
+**String**
 
+* "%.2d" % 2 #02
+* "%.3d" % 2 #002
+* "%.2d" % 300 #300
+* "%.3f" % 31 #31.000
+* A = "%.2d" % 2 #02
+* 'I am %d centimeter' % 174
