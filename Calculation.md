@@ -79,7 +79,7 @@ Materials Properties and Functions](https://th.fhi-berlin.mpg.de/th/Meetings/DFT
 
 **Tight Binding**
 * Tight Binding [Python Tight Binding (PythTB)](http://www.physics.rutgers.edu/pythtb/)
-* Tight Binding [ight Binding Programs for Computing the Band Structure of Semiconductors](http://www.wag.caltech.edu/home/rpm/projects/tight-binding/)
+* Tight Binding [Tight Binding Programs for Computing the Band Structure of Semiconductors](http://www.wag.caltech.edu/home/rpm/projects/tight-binding/)
 
 **Atomic Structure**
 * Structure [R.I.N.G.S.](http://rings-code.sourceforge.net/)
