@@ -7,6 +7,8 @@
 
 **North Korea**
 * [논문으로 살펴본 북한 과학의 현재](http://m.news.naver.com/read.nhn?mode=LSD&sid1=105&oid=584&aid=0000000764)
+* Chemistry World, 2018/03/18, ['My co-author is based in North Korea'](https://www.chemistryworld.com/careers/my-co-author-is-based-in-north-korea/3008636.article)
+* Nature NEWS, 2018/04/30, [Science in North Korea: how easing the nuclear stand-off might bolster research](https://www.nature.com/articles/d41586-018-05027-x)
 
 **Group management**
 * [A group handbook](https://hackingmaterials.com/2017/01/08/our-group-handbook/)
