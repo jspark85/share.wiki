@@ -73,6 +73,9 @@ Materials Properties and Functions](https://th.fhi-berlin.mpg.de/th/Meetings/DFT
 **Interface**
 * Lattice matching [ELS](https://github.com/keeeto/ElectronicLatticeMatch)
 
+**Surface**
+* [How to prepare an input file for surface calculations](https://www.researchgate.net/publication/256708563_How_to_prepare_an_input_file_for_surface_calculations)
+
 **Electronic Structure**
 * Band Unfolding [BandUP: Band Unfolding code for Plane-wave based calculations](https://www.ifm.liu.se/theomod/compphys/band-unfolding/)
 * [SUMO](http://sumo.readthedocs.io/en/latest/index.html)
