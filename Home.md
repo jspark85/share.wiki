@@ -19,6 +19,7 @@ List of useful links and tips maintained by [Dr Ji-Sang Park (박지상)](https:
 * [Presentation](https://github.com/jspark85/share/wiki/Presentation)
 * [Grant](https://github.com/jspark85/share/wiki/Grant)
 * [Application](https://github.com/jspark85/share/wiki/Application)
+* [Words and Phrases](https://github.com/jspark85/share/wiki/wap)
 
 **Code**
 * [Computer](https://github.com/jspark85/share/wiki/Computer)
