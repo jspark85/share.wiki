@@ -22,3 +22,7 @@
 
 **CV**
 * [Lower-Rated Publications Do Lower Academics’ Judgments of Publication Lists: Evidence from a Survey Experiment of Economists](https://www.sciencedirect.com/science/article/pii/S016748701830059X?via%3Dihub)
+
+**Funny**
+
+* [Chicken Chicken Chicken](https://www.youtube.com/watch?v=yL_-1d9OSdk&t=163s)
