@@ -49,3 +49,6 @@ List of useful links and tips maintained by [Dr Ji-Sang Park (박지상)](https:
 * [VESTA](https://github.com/jspark85/share/wiki/VESTA)
 * [WANNIER90](https://github.com/jspark85/share/wiki/WANNIER90)
 * [SIESTA](https://github.com/jspark85/share/wiki/SIESTA)
+
+**Research Topics**
+* [GaN](https://github.com/jspark85/share/wiki/GaN)
