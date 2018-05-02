@@ -21,8 +21,18 @@
 * [Starcell](http://www.starcell.eu/)
 * [European Commission, Starcell](https://cordis.europa.eu/project/rcn/206577_en.html)
 
-**Efficiency**
-* [NREL Efficiency Chart](https://www.nrel.gov/pv/assets/images/efficiency-chart.png)
+**High-throughput screening**
+
+* [High-throughput screening of inorganic compounds for the discovery of novel dielectric and optical materials](https://www.nature.com/articles/sdata2016134)
+* [High-throughput density-functional perturbation theory phonons for inorganic materials](https://www.nature.com/articles/sdata201865)
+* [High-throughput ab-initio dilute solute diffusion database](https://www.nature.com/articles/sdata201654)
+* [Charting the complete elastic properties of inorganic crystalline compounds](https://www.nature.com/articles/sdata20159)
+* [Surface energies of elemental crystals](https://www.nature.com/articles/sdata201680)
+* [A database to enable discovery and design of piezoelectric materials](https://www.nature.com/articles/sdata201553)
+* [High-throughput DFT calculations of formation energy, stability and oxygen vacancy formation energy of ABO3 perovskites](https://www.nature.com/articles/sdata2017153)
+* [An ab initio electronic transport database for inorganic materials](https://www.nature.com/articles/sdata201785)
+* [An open experimental database for exploring inorganic materials](https://www.nature.com/articles/sdata201853)
+* [A hybrid organic-inorganic perovskite dataset](https://www.nature.com/articles/sdata201757)
 
 **Applications**
 * [Scienctific American (2017) Sphere Made to Redefine Kilogram Has Purest Silicon Ever Created](https://www.scientificamerican.com/article/sphere-made-to-redefine-kilogram-has-purest-silicon-ever-created/)
