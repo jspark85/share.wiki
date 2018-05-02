@@ -3,6 +3,12 @@
 * [Arno Smets, TU Delft. Solar Energy](https://www.edx.org/course/solar-energy-delftx-et3034x-0)
 * [Chenming Hu, "Modern Semiconductor Devices for Integrated Circuits" and "SOLAR CELLS - From Basics to Advanced Systems"](https://people.eecs.berkeley.edu/~hu/)
 
+**Photovoltaic efficiency**
+ 
+* [Emergent ns2 Containing Solar Absorbers](https://github.com/SMTG-UCL/ns2-solar-absorbers)
+* [Interactive: Record-Breaking PV Cells](https://spectrum.ieee.org/static/interactive-record-breaking-pv-cells)
+* [NREL Best Research-Cell Efficiencies](https://www.nrel.gov/pv/assets/images/efficiency-chart.png)
+
 **Solar cell simulation**
 * [Solcore](https://github.com/dalonsoa/solcore5)
 * [AFORS-HET: numerical simulation of Solar Cells and Measurements](https://www.helmholtz-berlin.de/forschung/oe/ee/si-pv/projekte/asicsi/afors-het/index_en.html)
