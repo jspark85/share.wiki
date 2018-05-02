@@ -38,6 +38,10 @@
 * [Electrical Polarization and Orbital Magnetization: The Modern Theories](http://psi-k.net/download/highlights/Highlight_96.pdf)
 * [An Introduction to Maximally-Localized Wannier Functions](http://psi-k.net/download/highlights/Highlight_57.pdf)
 
+**Review papers (Solar cells)**
+
+* [Cu2ZnSnS4 solar cells: Physics and technology by alternative tracks](http://orbit.dtu.dk/files/127630847/Andrea_Crovetto_PhD_thesis_M_IKKE_OFFENTLIGG_RES.pdf)
+
 **Review papers (Defect)**
 
 * J. Appl. Phys. 95, 3851 (2004). [First-principles calculations for defects and impurities: Applications to III- nitrides](https://aip.scitation.org/doi/abs/10.1063/1.1682673)
