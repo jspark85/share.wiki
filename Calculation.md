@@ -91,6 +91,11 @@ Materials Properties and Functions](https://th.fhi-berlin.mpg.de/th/Meetings/DFT
 * [Alloy Theoretic Automated Toolkit (ATAT) Home Page](https://www.brown.edu/Departments/Engineering/Labs/avdw/atat/)
 * [AmorphousStructureGenerator](https://github.com/keeeto/AmorphousStructureGenerator)
 
+** kinetic Monte Carlo**
+
+* [Adaptive kinetic Monte Carlo](http://theory.cm.utexas.edu/eon/akmc.html)
+* [SPPARKS](http://spparks.sandia.gov/)
+
 **miscellaneous**
 * [HenkelmanGroup](http://henkelmanlab.org/code/) vtst, bader, eon, tsase
 * [Pseudo Dojo](http://www.pseudo-dojo.org/)
