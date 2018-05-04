@@ -89,6 +89,7 @@ Materials Properties and Functions](https://th.fhi-berlin.mpg.de/th/Meetings/DFT
 * Structure [R.I.N.G.S.](http://rings-code.sourceforge.net/)
 * Structure [DiffPy](http://www.diffpy.org/)
 * [Alloy Theoretic Automated Toolkit (ATAT) Home Page](https://www.brown.edu/Departments/Engineering/Labs/avdw/atat/)
+* [AmorphousStructureGenerator](https://github.com/keeeto/AmorphousStructureGenerator)
 
 **miscellaneous**
 * [HenkelmanGroup](http://henkelmanlab.org/code/) vtst, bader, eon, tsase
