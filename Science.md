@@ -40,6 +40,7 @@
 
 **Condensed Matter Physics**
 * [Resta, Geometry and Topology in Electronic Structure Theory  2013-2014](http://www-dft.ts.infn.it/~resta/gtse/)
+* [Workshop on Localisation in Quantum Systems](https://caneslocalisation.github.io/lectures/)
 
 **Academia**
 * [List of academic ranks](https://en.wikipedia.org/wiki/List_of_academic_ranks)
