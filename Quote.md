@@ -2,6 +2,7 @@
 * We tend to give too much credit to whichever clever person is standing nearby at the right moment -- Matt Ridley
 * It takes a wise man to know whether he has found a ROPE or LOST A MULE. - Anonymous
 * People who boast about their I.Q. are losers. - Stephen Hawking ([NYT](https://www.nytimes.com/2004/12/12/magazine/the-science-of-secondguessing.html))
+* We are what we repeatedly do. Excellence, then, is not an act, but a habit. -- Aristotle
 
 **Self-regulation**
 * Nobody kicks the dead dog -- Dale Carnegie
@@ -11,6 +12,7 @@
 * If you're lazy and unreliable, it doesn't matter what you're good at. - Charlie Munger
 * Don't drift into self-pity because it doesn't solve any problems. - Charlie Munger
 * Nothing in life is to be feared, it is only to be understood. Now is the time to understand more, so that we may fear less. ― Marie Curie
+* My goal is to do this communication efficiently, in batch mode --- like, one day every three months. -- Donald Knuth
 
 **Life**
 * Life has terrible and unfair blows. Utilize them in a constructive fashion. - Charlie Munger
@@ -38,6 +40,7 @@
 * The aim of science is to make difficult things understandable in a simpler way; the aim of poetry is to state simple things in an incomprehensible way. The two are incompatible. -- Paul Dirac
 * God used beautiful mathematics in creating the world. -- Paul Dirac
 * The behavior of large and complex aggregates of elementary particles, it turns out, is not to be understood in terms of simple extrapolation of the properties of a few particles. Instead, at each level of complexity entirely new properties appear, and the understanding of the new bevaviors requires research which I think is as fundamental in its nature as any other -- P. W. Anderson
+* Science is more than a body of knowledge. It's a way of thinking. -- Carl Sagan
 
 **Defect**
 * People are like crystals. It is the defects in them that make them interesting. - Sir F.Charles Frank
@@ -53,6 +56,7 @@
 * Hire for Attitude, Train for Skill - Southwest
 * You cannot teach a man anything; you can only help him discover it in himself. - Galileo
 * Plans are worthless, but planning is everything. Dwight D. Eisenhower
+* Every public servant should be demoted to the immediately lower rank ... because they were advanced until they became incompetent. -- Ortega y Gasset 
 
 **Scientist**
 * If we are honest — and scientists have to be — we must admit that religion is a jumble of false assertions, with no basis in reality. The very idea of God is a product of the human imagination. -- Paul Dirac
