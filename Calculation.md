@@ -95,6 +95,7 @@ Materials Properties and Functions](https://th.fhi-berlin.mpg.de/th/Meetings/DFT
 
 * [Adaptive kinetic Monte Carlo](http://theory.cm.utexas.edu/eon/akmc.html)
 * [SPPARKS](http://spparks.sandia.gov/)
+* [Zacros](http://www.ucl.ac.uk/~ucecmst/software.html)
 
 **miscellaneous**
 * [HenkelmanGroup](http://henkelmanlab.org/code/) vtst, bader, eon, tsase
