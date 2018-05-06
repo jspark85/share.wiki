@@ -7,6 +7,7 @@ List of useful links and tips maintained by [Dr Ji-Sang Park (박지상)](https:
 
 **Science**
 * [General Science](https://github.com/jspark85/share/wiki/Science)
+* [Physics](https://github.com/jspark85/share/wiki/physics)
 * [Semiconductor](https://github.com/jspark85/share/wiki/Semiconductor)
 * [Crystal](https://github.com/jspark85/share/wiki/Crystal)
 
