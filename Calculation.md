@@ -31,6 +31,7 @@ Materials Properties and Functions](https://th.fhi-berlin.mpg.de/th/Meetings/DFT
 * [Bandgap of Si in GW](http://cms.mpi.univie.ac.at/wiki/index.php/Bandgap_of_Si_in_GW)
 * [A general recipe to calculate ACFDT-RPA total energies](http://cms.mpi.univie.ac.at/vasp/vasp/general_recipe_calculate_ACFDT_RPA_total_energies.html)
 * [Lectures and presentations](https://cms.mpi.univie.ac.at/wiki/index.php/Lectures_and_presentations)
+* [Installing VASP](https://cms.mpi.univie.ac.at/wiki/index.php/Installing_VASP)
 
 **WANNIER90**
 * [Wannier90 User Guide](http://www.wannier.org/user_guide.html)
