@@ -23,3 +23,6 @@
 
 **CV**
 * [Lower-Rated Publications Do Lower Academics’ Judgments of Publication Lists: Evidence from a Survey Experiment of Economists](https://www.sciencedirect.com/science/article/pii/S016748701830059X?via%3Dihub)
+
+**Evolution**
+* [Scientific American, 2018/05, People Who Understand Evolution Are More Likely to Accept It](https://www.scientificamerican.com/article/people-who-understand-evolution-are-more-likely-to-accept-it1/)
