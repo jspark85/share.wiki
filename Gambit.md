@@ -9,6 +9,8 @@
 * [Physics reviewers are concise](https://physicstoday.scitation.org/do/10.1063/PT.6.1.20180510a/full/)
 
 **Academia**
+* [How people in science see each other](https://twitter.com/SantaCruzBio/status/978747704581877760)
+* [멍부/똑부/멍게/똑게](http://v.media.daum.net/v/20121030030706758)
 * [Chicken chicken chicken](https://www.youtube.com/watch?v=yL_-1d9OSdk&t=163s)
 * [Donald Knuth's home page, Email](https://www-cs-faculty.stanford.edu/~knuth/email.html)
 * [Your life ambition](http://phdcomics.com/comics/archive.php?comicid=1012)
