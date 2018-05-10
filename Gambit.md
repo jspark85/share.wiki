@@ -5,6 +5,7 @@
 * [PRL (2009) Editorial: Is PRL Too Large to Have an ‘‘Impact’’?](https://journals.aps.org/edannounce/PhysRevLett.102.060001)
 * [Chicken chicken chicken](https://www.youtube.com/watch?v=yL_-1d9OSdk&t=163s)
 * [Donald Knuth's home page, Email](https://www-cs-faculty.stanford.edu/~knuth/email.html)
+* [Physics reviewers are concise](https://physicstoday.scitation.org/do/10.1063/PT.6.1.20180510a/full/)
 
 **North Korea**
 * [논문으로 살펴본 북한 과학의 현재](http://m.news.naver.com/read.nhn?mode=LSD&sid1=105&oid=584&aid=0000000764)
