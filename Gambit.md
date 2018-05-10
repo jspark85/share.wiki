@@ -41,17 +41,18 @@
 * [(2011) Can apparent superluminal neutrino speeds be explained as a quantum weak measurement?](https://arxiv.org/abs/1110.2832)
 * [(2012) The Power of Kawaii: Viewing Cute Images Promotes a Careful Behavior and Narrows Attentional Focus](http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0046362)
 * [Susan E. Hough (2018) Do Large (Magnitude  ≥8 ) Global Earthquakes Occur on Preferred Days of the Calendar Year or Lunar Cycle?](https://pubs.geoscienceworld.org/ssa/srl/article/525827/do-large-magnitude-8-global-earthquakes-occur-on)
-* [The author list](http://phdcomics.com/comics/archive.php?comicid=562)
-* [Addressing Reviewer Comments](http://phdcomics.com/comics/archive.php?comicid=581)
-* [Abstract MadLibs](http://phdcomics.com/comics/archive.php?comicid=1121)
-* [Addressing Reviewer Comments](http://phdcomics.com/comics/archive.php?comicid=581)
 * [Sentences you will probably never read in a published paper](http://phdcomics.com/comics/archive.php?comicid=1312)
 * [Nature vs. Science](http://phdcomics.com/comics/archive.php?comicid=1199)
-* [References](http://phdcomics.com/comics/archive.php?comicid=286)
-* [Academic Rejection Letter](http://phdcomics.com/comics/archive.php?comicid=1888)
-* [For keeping your paper within the page limit](http://phdcomics.com/comics/archive.php?comicid=926)
-* [The methodology section translator](http://phdcomics.com/comics/archive.php?comicid=1476)
 * [Your (real) impact factor](http://phdcomics.com/comics/archive.php?comicid=1108)
+
+**On writing papers**
+* [The author list](http://phdcomics.com/comics/archive.php?comicid=562)
+* [Abstract MadLibs](http://phdcomics.com/comics/archive.php?comicid=1121)
+* [The methodology section translator](http://phdcomics.com/comics/archive.php?comicid=1476)
+* [References](http://phdcomics.com/comics/archive.php?comicid=286)
+* [For keeping your paper within the page limit](http://phdcomics.com/comics/archive.php?comicid=926)
+* [Addressing Reviewer Comments](http://phdcomics.com/comics/archive.php?comicid=581)
+* [Academic Rejection Letter](http://phdcomics.com/comics/archive.php?comicid=1888)
 
 **CV**
 * [Lower-Rated Publications Do Lower Academics’ Judgments of Publication Lists: Evidence from a Survey Experiment of Economists](https://www.sciencedirect.com/science/article/pii/S016748701830059X?via%3Dihub)
