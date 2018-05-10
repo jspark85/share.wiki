@@ -14,7 +14,6 @@
 * [Your life ambition](http://phdcomics.com/comics/archive.php?comicid=1012)
 * [Academic Salaries](http://phdcomics.com/comics/archive.php?comicid=1086)
 * [The evolution of intellectual freedom](http://phdcomics.com/comics/archive.php?comicid=1436)
-* [What to call your academic event](http://phdcomics.com/comics/archive.php?comicid=1704)
 
 **North Korea**
 * [논문으로 살펴본 북한 과학의 현재](http://m.news.naver.com/read.nhn?mode=LSD&sid1=105&oid=584&aid=0000000764)
@@ -74,7 +73,7 @@
 * [Should you ask a question during seminar?](http://phdcomics.com/comics/archive.php?comicid=1632)
 * [Call for papers](http://phdcomics.com/comics/archive.php?comicid=1335)
 * [Your conference presentation](http://phdcomics.com/comics/archive.php?comicid=1553)
-
+* [What to call your academic event](http://phdcomics.com/comics/archive.php?comicid=1704)
 
 **Grant**
 * [Grant cycle](http://phdcomics.com/comics.php?f=1431)
