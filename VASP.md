@@ -105,3 +105,5 @@ See [IALGO](https://cms.mpi.univie.ac.at/wiki/index.php/IALGO) and [ALGO](https:
     CLZ =  1
 
 * ALGO = Damped vs. Normal
+
+* NKRED, NKREDX, NKREDY, NKREDZ
