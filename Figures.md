@@ -1,0 +1,1 @@
+[Jason Kottke, May 08, 2018, An online collection of high-res scans of M.C. Escher’s prints](https://kottke.org/18/05/an-online-collection-of-high-res-scans-of-mc-eschers-prints/
