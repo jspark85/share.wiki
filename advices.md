@@ -41,3 +41,7 @@
 * [Ten Simple Rules for Writing a Postdoctoral Fellowship](http://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1004934)
 * [Ten Simple Rules for Approaching a New Job](http://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1003660)
 * [Ten Simple Rules for Choosing between Industry and Academia](http://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1000388)
+
+**깊게 생각하기**
+
+* [아인슈타인, 다윈, 니체를 성공으로 이끈 2시간의 법칙](https://www.youtube.com/watch?v=hpXL2QLLTuQ)
