@@ -106,4 +106,5 @@ See [IALGO](https://cms.mpi.univie.ac.at/wiki/index.php/IALGO) and [ALGO](https:
 
 * ALGO = Damped vs. Normal
 
+**Reduce calculation size**
 * NKRED, NKREDX, NKREDY, NKREDZ
