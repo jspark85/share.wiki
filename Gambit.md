@@ -15,6 +15,7 @@
 * [Your life ambition](http://phdcomics.com/comics/archive.php?comicid=1012)
 * [Academic Salaries](http://phdcomics.com/comics/archive.php?comicid=1086)
 * [The evolution of intellectual freedom](http://phdcomics.com/comics/archive.php?comicid=1436)
+* [Nature, 23 APRIL 2018, Scientists’ early grant success fuels further funding](https://www.nature.com/articles/d41586-018-04958-9)
 
 **Productivity**
 * [Donald Knuth's home page, Email](https://www-cs-faculty.stanford.edu/~knuth/email.html)
