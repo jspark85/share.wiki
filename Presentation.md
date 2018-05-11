@@ -7,3 +7,5 @@
 **TTS**
 
 * [Text to Speech](http://www.fromtexttospeech.com/)
+* [Google](https://cloud.google.com/text-to-speech/)
+* [Balabolka](http://www.cross-plus-a.com/kr/balabolka.htm)
