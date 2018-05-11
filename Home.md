@@ -38,6 +38,7 @@ List of useful links and tips maintained by [Dr Ji-Sang Park (박지상)](https:
 **Gambit**
 * [Gambit](https://github.com/jspark85/share/wiki/Gambit)
 * [Personal](https://github.com/jspark85/share/wiki/Personal)
+* [Figures](https://github.com/jspark85/share/wiki/Figures)
 
 **Tips**
 * [Emoji and unicodes](https://github.com/jspark85/share/wiki/Emoji)
