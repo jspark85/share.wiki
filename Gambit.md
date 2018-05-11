@@ -35,7 +35,6 @@
 * [The semiotics of professor e-mail signatures](http://phdcomics.com/comics/archive.php?comicid=1413)
 * [Meeting agenda vs. meeting reality](http://phdcomics.com/comics/archive.php?comicid=970)
 
-
 **Papers**
 * [The Shortest Papers Ever Published](https://blog.paperpile.com/shortest-papers/)
 * [J. K. Gardner  L. Knopoff (1974) Is the sequence of earthquakes in Southern California, with aftershocks removed, Poissonian?](https://pubs.geoscienceworld.org/ssa/bssa/article/64/5/1363/117341/is-the-sequence-of-earthquakes-in-southern)
@@ -74,6 +73,7 @@
 * [Your thesis title](http://phdcomics.com/comics/archive.php?comicid=718)
 * [Your thesis committee](http://phdcomics.com/comics/archive.php?comicid=1537)
 * [Your computer desktop](http://phdcomics.com/comics/archive.php?comicid=1168)
+* [PhDs are](https://twitter.com/emmabell42/status/991400174164611072)
 
 **Conference**
 * [Should you ask a question during seminar?](http://phdcomics.com/comics/archive.php?comicid=1632)
