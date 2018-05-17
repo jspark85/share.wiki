@@ -90,22 +90,17 @@ Materials Properties and Functions](https://th.fhi-berlin.mpg.de/th/Meetings/DFT
 **BrillouinZones**
 * [BrillouinZones](https://github.com/hedhyw/BrillouinZones)
 
-**Tight Binding**
+**Approximate theories**
 * Tight Binding [Python Tight Binding (PythTB)](http://www.physics.rutgers.edu/pythtb/)
 * Tight Binding [Tight Binding Programs for Computing the Band Structure of Semiconductors](http://www.wag.caltech.edu/home/rpm/projects/tight-binding/)
 * [Pybinding](https://github.com/dean0x7d/pybinding) [documents](http://docs.pybinding.site/en/stable/)
 * [sisl](https://github.com/zerothi/sisl)
 * [TBmodels](https://github.com/Z2PackDev/TBmodels)
-
-**Extended Huckel**
-* [pyBand](https://github.com/NicoRenaud/pyBand) 
+* [kdotp-symmetry](https://github.com/greschd/kdotp-symmetry) [docs](http://z2pack.ethz.ch/kdotp-symmetry/)
+* [pyBand](https://github.com/NicoRenaud/pyBand) Extended Huckel
 
 **Superconductor**
 * [Predict the Critical Temperature of a Superconductor](https://github.com/khamidieh/predict_tc)
-
-**kp**
-
-* [kdotp-symmetry](https://github.com/greschd/kdotp-symmetry) [docs](http://z2pack.ethz.ch/kdotp-symmetry/)
 
 **Atomic Structure**
 * Structure [R.I.N.G.S.](http://rings-code.sourceforge.net/)
