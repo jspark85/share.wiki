@@ -77,14 +77,35 @@ Materials Properties and Functions](https://th.fhi-berlin.mpg.de/th/Meetings/DFT
 
 **Surface**
 * [How to prepare an input file for surface calculations](https://www.researchgate.net/publication/256708563_How_to_prepare_an_input_file_for_surface_calculations)
+* [SHG Yield for Semiconductor Surfaces](https://github.com/roguephysicist/SHGYield)
 
 **Electronic Structure**
 * Band Unfolding [BandUP: Band Unfolding code for Plane-wave based calculations](https://www.ifm.liu.se/theomod/compphys/band-unfolding/)
 * [SUMO](http://sumo.readthedocs.io/en/latest/index.html)
+* [SternheimerGW](https://github.com/QEF/SternheimerGW)
+
+**Topology**
+* [z2pack](https://github.com/Z2PackDev/Z2Pack)
+
+**BrillouinZones**
+* [BrillouinZones](https://github.com/hedhyw/BrillouinZones)
 
 **Tight Binding**
 * Tight Binding [Python Tight Binding (PythTB)](http://www.physics.rutgers.edu/pythtb/)
 * Tight Binding [Tight Binding Programs for Computing the Band Structure of Semiconductors](http://www.wag.caltech.edu/home/rpm/projects/tight-binding/)
+* [Pybinding](https://github.com/dean0x7d/pybinding) [documents](http://docs.pybinding.site/en/stable/)
+* [sisl](https://github.com/zerothi/sisl)
+* [TBmodels](https://github.com/Z2PackDev/TBmodels)
+
+**Extended Huckel**
+* [pyBand](https://github.com/NicoRenaud/pyBand) 
+
+**Superconductor**
+* [Predict the Critical Temperature of a Superconductor](https://github.com/khamidieh/predict_tc)
+
+**kp**
+
+* [kdotp-symmetry](https://github.com/greschd/kdotp-symmetry) [docs](http://z2pack.ethz.ch/kdotp-symmetry/)
 
 **Atomic Structure**
 * Structure [R.I.N.G.S.](http://rings-code.sourceforge.net/)
@@ -109,3 +130,4 @@ Materials Properties and Functions](https://th.fhi-berlin.mpg.de/th/Meetings/DFT
 * [Kwant](https://kwant-project.org/about#)
 * [abipy](https://github.com/abinit/abipy/tree/f79b1db8daee6af6e1c74c755bbd928c24b86fc3)
 * [MacroDensity](https://github.com/WMD-group/MacroDensity)
+* [Smooth Trajectory](https://github.com/funkymunkycool/smooth_trajectory) .xyz and .cube
