@@ -68,6 +68,7 @@ See [Typical_hybrid_functional_Hartree_Fock_calculations](https://cms.mpi.univie
 **Dielectric function**
 
 * [LOPTICS](https://cms.mpi.univie.ac.at/wiki/index.php/LOPTICS) Find "REAL DIELECTRIC FUNCTION"
+* [Dielectric properties of SiC](https://cms.mpi.univie.ac.at/wiki/index.php/Dielectric_properties_of_SiC)
 * [Improving the dielectric function](https://cms.mpi.univie.ac.at/wiki/index.php/Improving_the_dielectric_function)
 * `k-point     1 :       0.0000    0.0000    0.0000`
 * `band No.  band energies     occupation`
