@@ -43,4 +43,7 @@
 **Energy**
 * Begin CG opt. move =     
 * (Free)E + p*V (eV/cell)  
-* Target enthalpy (eV/cell) 
+* Target enthalpy (eV/cell)
+
+**Coordinates**
+* Fractional Ang
