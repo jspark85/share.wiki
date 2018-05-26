@@ -1,1 +1,2 @@
+* [Philosophiæ Naturalis Principia Mathematica (MS/69)](https://cudl.lib.cam.ac.uk/view/MS-ROYALSOCIETY-00069/7)
 * [Prof. Tony Paxton, Introduction to the tight binding approximation](http://slideshot.epfl.ch/play/marvel_paxton1)
