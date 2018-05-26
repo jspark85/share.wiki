@@ -1,3 +1,6 @@
+**Books**
+* [Modeling materials using density functional theory](http://kitchingroup.cheme.cmu.edu/dft-book/dft.html)
+
 **Slides**
 * [Hands-on Tutorial Workshop 2011 on Ab Initio Molecular Simulations:
 Toward a First-Principles Understanding of
