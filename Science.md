@@ -19,6 +19,7 @@
 
 **Materials**
 * [Critical Raw Materials](http://ec.europa.eu/growth/sectors/raw-materials/specific-interest/critical_nl)
+* [Matminer: An open source toolkit for materials data mining](https://www.sciencedirect.com/science/article/pii/S0927025618303252)
 
 **Physics** 
 * [The Feynman Lectures on Physics](http://www.feynmanlectures.caltech.edu/)
