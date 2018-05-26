@@ -14,7 +14,8 @@
 * [Atomic Reference Data for Electronic Structure Calculations](https://www.nist.gov/pml/data/atomic-reference-data-electronic-structure-calculations)
 * [WebElements Periodic Table](https://www.webelements.com/)
 * [RSC Periodic Table](http://www.rsc.org/periodic-table)
-* [Wikipedia Periodic Table](https://en.wikipedia.org/wiki/Periodic_table)
+* [Wikipedia Periodic Table](https://en.wikipedia.org/wiki/Periodic_table)\
+* [KnowledgeDoor](http://www.knowledgedoor.com/)
 
 **Materials**
 * [Critical Raw Materials](http://ec.europa.eu/growth/sectors/raw-materials/specific-interest/critical_nl)
