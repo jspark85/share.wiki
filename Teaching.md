@@ -16,3 +16,4 @@
 * [KOOC_"유학과 취업을 위한 문서 작성법"_KAIST 인문사회과학부 박선민 교수](https://www.youtube.com/watch?v=hqFiFAEf28s&feature=youtu.be)
 * [2018 미국 대학원 유학 가이드북](http://www.leadersuhak.com/2018-%EB%AF%B8%EA%B5%AD-%EB%8C%80%ED%95%99%EC%9B%90-%EC%9C%A0%ED%95%99-%EA%B0%80%EC%9D%B4%EB%93%9C%EB%B6%81-2/?ckattempt=1)
 * [Nature, 23 May 2018, How to fit in when you join a lab abroad](https://www.nature.com/articles/d41586-018-05215-9)
+* [World University Rankings 2018 by subject: physical sciences](https://www.timeshighereducation.com/world-university-rankings/2018/subject-ranking/physical-sciences#!/page/0/length/25/sort_by/rank/sort_order/asc/cols/stats)
