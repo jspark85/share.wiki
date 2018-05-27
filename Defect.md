@@ -3,4 +3,4 @@
 
 **Extended defects**
 
-* [Science 360, 772 (2018). Extraordinary plasticity of an inorganic semiconductor in darkness](http://science.sciencemag.org/content/360/6390/772?rss=1
+* [Science 360, 772 (2018). Extraordinary plasticity of an inorganic semiconductor in darkness](http://science.sciencemag.org/content/360/6390/772?rss=1)
