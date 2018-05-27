@@ -2,6 +2,7 @@
 * [PV Education](http://www.pveducation.org/)
 * [Arno Smets, TU Delft. Solar Energy](https://www.edx.org/course/solar-energy-delftx-et3034x-0)
 * [Chenming Hu, "Modern Semiconductor Devices for Integrated Circuits" and "SOLAR CELLS - From Basics to Advanced Systems"](https://people.eecs.berkeley.edu/~hu/)
+* [Jenny Nelson, The Physics of Solar Cells](https://www.worldscientific.com/worldscibooks/10.1142/p276)
 * [NGPV: Center for Next Generation Photovoltaics, Jim Sites, "Thin-Film Solar Cells"](https://youtu.be/K1aZncOpr7k)
 
 **Photovoltaic efficiency**
