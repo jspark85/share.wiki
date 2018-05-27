@@ -21,3 +21,4 @@
 
 * [Su-Huai Wei, Defect Control of Kesterite Cu2ZnSn(S,Se)4 for Thin-film Solar Cell Absorbers](https://mathinstitutes.org/videos/videos/3110)
 * [Aron Walsh, From Atoms to Devices: Materials design for new energy technologies](https://uniofbath.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=e0140972-2be3-41d9-b3a4-8bff00c30466)
+* [Jim Sites, Thin-Film Solar Cells](https://youtu.be/K1aZncOpr7k)
