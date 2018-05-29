@@ -27,6 +27,7 @@
 * Real knowledge is knowing that you don't know anything. - Charlie Munger
 * Keep it simple. - Charlie Munger
 * There are no facts, only interpretations. - Friedrich Nietzsche
+* Tell me and I forget, teach me and I may remember, involve me and I learn. -- Benjamin Franklin
 
 **Attitude**
 * Avoid extremely intense ideology because it ruins your mind. - Charlie Munger
