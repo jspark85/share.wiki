@@ -42,6 +42,9 @@
 
 * [Cu2ZnSnS4 solar cells: Physics and technology by alternative tracks](http://orbit.dtu.dk/files/127630847/Andrea_Crovetto_PhD_thesis_M_IKKE_OFFENTLIGG_RES.pdf)
 
+**Review papers (Material)**
+[Applied Physics Express 11, 060101 (2018), Design and exploration of semiconductors from first principles: A review of recent advances](http://iopscience.iop.org/article/10.7567/APEX.11.060101/pdf)
+
 **Review papers (Defect)**
 
 * J. Appl. Phys. 95, 3851 (2004). [First-principles calculations for defects and impurities: Applications to III- nitrides](https://aip.scitation.org/doi/abs/10.1063/1.1682673)
