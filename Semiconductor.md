@@ -35,3 +35,5 @@
 **Semiconductor Device**
 * [Science and Nanoengineering of Semiconductor Materials and Nanostructures](https://www.albany.edu/~soktyabr/NNSE618/)
 * [First Solar, Photovoltaic device with transparent tunnel junction](https://patents.google.com/patent/WO2018071509A1/)
+* [Extending The IC Roadmap](https://semiengineering.com/extending-the-ic-roadmap/)
+* [Nanosheet FET](https://semiengineering.com/knowledge_centers/ic-types/transistors/3d/nanosheet-fet/)
