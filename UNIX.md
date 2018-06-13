@@ -69,4 +69,4 @@
 ](https://stackoverflow.com/questions/33412974/how-to-uninstall-a-package-installed-with-pip-install-user)
 
 **grep**
-* grep "'\'*" PARCHG*
+* grep "'\\'*" PARCHG*
