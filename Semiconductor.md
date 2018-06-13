@@ -34,3 +34,4 @@
 
 **Semiconductor Device**
 * [Science and Nanoengineering of Semiconductor Materials and Nanostructures](https://www.albany.edu/~soktyabr/NNSE618/)
+* [First Solar, Photovoltaic device with transparent tunnel junction](https://patents.google.com/patent/WO2018071509A1/)
