@@ -26,3 +26,6 @@
 
 **Tools**
 * [Crystallographic software list](https://www.iucr.org/resources/other-directories/software?result_42405_result_page=C)
+
+**Simple Descriptor**
+* [The factors influencing solid state structure — A modern Mendeleyevian answer](https://www.sciencedirect.com/science/article/pii/0038109881900995)
