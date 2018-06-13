@@ -31,3 +31,6 @@
 * [Wearables](https://spectrum.ieee.org/energywise/energy/renewables/stretchy-waterproof-solar-cells-to-power-wearables?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+IeeeSpectrum+%28IEEE+Spectrum%29)
 * [Road surface made of solar panels](https://www.wired.com/2014/05/solar-road/)
 * [Nature Energy volume 2, 17140 (2017). The underestimated potential of solar energy to mitigate climate change](https://www.nature.com/articles/nenergy2017140)
+
+**Semiconductor Device**
+* [Science and Nanoengineering of Semiconductor Materials and Nanostructures](https://www.albany.edu/~soktyabr/NNSE618/)
