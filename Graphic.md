@@ -1,3 +1,6 @@
+**General**
+*[Fundamentals of Data Visualization, Claus O. Wilke](http://serialmentor.com/dataviz/)
+
 **Plot Data**
 * [Wolfram alpha](https://www.wolframalpha.com/)
 * [Matplotlib (official)](https://matplotlib.org/)
