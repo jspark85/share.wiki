@@ -37,3 +37,4 @@
 * [First Solar, Photovoltaic device with transparent tunnel junction](https://patents.google.com/patent/WO2018071509A1/)
 * [Extending The IC Roadmap](https://semiengineering.com/extending-the-ic-roadmap/)
 * [Nanosheet FET](https://semiengineering.com/knowledge_centers/ic-types/transistors/3d/nanosheet-fet/)
+* [JUNE 14TH, 2018, Chip Dis-Integration](https://semiengineering.com/chip-dis-integration/)
