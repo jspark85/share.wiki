@@ -11,3 +11,26 @@
 * [경희대학교 교수pool](https://bang.khu.ac.kr/hjis2//pool/login_native.jsp)
 * [부산대학교 교원채용](http://ppes.pusan.ac.kr/)
 * [동국대학교 교원채용](http://www.dongguk.edu/mbs/kr/jsp/board/list.jsp?boardId=3686&id=kr_010901000000)
+
+**박사 후 연구원 인터뷰 조언**
+* [Nature 453, 424 (2008). The postdoc interview](https://www.nature.com/naturejobs/science/articles/10.1038/nj7193-424b)
+* [“Put Your Best Foot Forward” – Tips for the Postdoc Interview and Choosing a Lab](https://www.ascb.org/compass/compass-points/put-your-best-foot-forward-tips-for-the-postdoc-interview-and-choosing-a-lab/)
+* [Cornell, Interviews for Academic Positions](https://postdocs.cornell.edu/interviews-academic-positions)
+* [Postdoc Interview Preparation: Sample Questions and Answers By Ellen Moran](http://bitesizebio.com/10393/postdoc-interview-preparation-sample-questions-and-answers/)
+* 인터뷰어가 궁금한 것이 있는지 물어보는 경우가 많다.
+* 미팅 얼마나 자주 하는가 물어보는 것도 중요하다.
+* 스카이프로 할 때 모니터 보면 다른데 쳐다보는 것 같이 보인다. 랩탑 위치를 조절하는 것이 좋다.
+* 네트워크 상태 확인
+* 대체로 양복
+* 헤드셋/이어폰을 사용하면 상대방의 말을 더 잘 들을 수 있다
+* 당신을 소개해달라
+* 우리가 왜 당신을 뽑아야 하는가?
+* 이 일이 끝나고 나서 어떤 일을 하고 싶은가?
+* 얼마나 오래 머물고 싶은가?
+* 당신의 최종 목표는 무엇인가? (직장)
+* 왜 이 자리를 원하는가?
+* 지금 위치에 대해 설명해달라
+* 포스팅에 대해서 어떻게 이해하고 있는가?
+* 학생을 지도한 경험이 있는가?
+* 혼자서 일하는 것을 선호하는가 아니면 같이 일하는 것을 좋아하는가?
+* 당신 자신이 하고 싶은 연구 아이디어가 있는가?
