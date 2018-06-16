@@ -5,6 +5,7 @@
 * [Hands-on Tutorial Workshop 2011 on Ab Initio Molecular Simulations:
 Toward a First-Principles Understanding of
 Materials Properties and Functions](https://th.fhi-berlin.mpg.de/th/Meetings/DFT-workshop-Berlin2011/presentations.php)
+* [Hands-on Workshop Density-Functional Theory and Beyond: Accuracy, Efficiency and Reproducibility in Computational Materials Science Hands-on Workshop Density-Functional Theory and Beyond: Accuracy, Efficiency and Reproducibility in Computational Materials Science](https://th.fhi-berlin.mpg.de/sitesub/meetings/dft-workshop-2017/index.php?n=Meeting.Program)
 * [2018 ICTP/Psi-k/CECAM School on Electron-Phonon Physics from First Principles](http://epw.org.uk/Documentation/School2018)
 * [Materials by Computational Design – A Bottom Up Approach, Anderson Janotti](https://pdfs.semanticscholar.org/presentation/9b00/e5fcfa1151738635a33ac0522cbc8a10015f.pdf)
 
