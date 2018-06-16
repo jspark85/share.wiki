@@ -87,3 +87,6 @@
 **Others**
 * [Clever Acronyms](http://phdcomics.com/comics/archive.php?comicid=1100)
 * [Architectural styles](http://phdcomics.com/comics/archive.php?comicid=999)
+
+**Word**
+* [Diffen](https://www.diffen.com/)
