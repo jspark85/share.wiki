@@ -25,3 +25,7 @@
 * [Website](http://sumo.readthedocs.io/en/latest/index.html)
 * sumo-dosplot --width 6 --height 6 --xmin -4 --xmax 6 --columns 1
 * sumo-optplot -b --xmax 6.5 --ymax 2000000
+
+**Resizing**
+
+* [Rapid Resizer](https://www.rapidresizer.com/)
