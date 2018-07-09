@@ -11,6 +11,7 @@
 * [경희대학교 교수pool](https://bang.khu.ac.kr/hjis2//pool/login_native.jsp)
 * [부산대학교 교원채용](http://ppes.pusan.ac.kr/)
 * [동국대학교 교원채용](http://www.dongguk.edu/mbs/kr/jsp/board/list.jsp?boardId=3686&id=kr_010901000000)
+* [연세대학교](https://faculty.yonsei.ac.kr/kapply/default.asp)
 
 **박사 후 연구원 인터뷰 조언**
 * [Nature 453, 424 (2008). The postdoc interview](https://www.nature.com/naturejobs/science/articles/10.1038/nj7193-424b)
