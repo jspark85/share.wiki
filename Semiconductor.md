@@ -33,8 +33,8 @@
 * [Nature Energy volume 2, 17140 (2017). The underestimated potential of solar energy to mitigate climate change](https://www.nature.com/articles/nenergy2017140)
 
 **LED**
-
 * [The LED’s Dark Secret](https://spectrum.ieee.org/semiconductors/optoelectronics/the-leds-dark-secret)
+* [Nobel Prize Puts Blue LEDs in Spotlight](https://spectrum.ieee.org/semiconductors/optoelectronics/nobel-prize-puts-blue-leds-in-spotlight)
 
 **Semiconductor Device**
 * [Science and Nanoengineering of Semiconductor Materials and Nanostructures](https://www.albany.edu/~soktyabr/NNSE618/)
