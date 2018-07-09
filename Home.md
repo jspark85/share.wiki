@@ -5,8 +5,9 @@ List of useful links and tips maintained by [Dr Ji-Sang Park (박지상)](https:
 * [ResearchGate](https://www.researchgate.net/profile/Ji_Sang_Park)
 * [arXiv](https://arxiv.org/find/all/1/au:+park_Ji_sang/0/1/0/all/0/1?skip=0&query_id=813b43a1c40f4a0c)
 
-**Science**
+**Science and Technology**
 * [General Science](https://github.com/jspark85/share/wiki/Science)
+* [Technology](https://github.com/jspark85/share/wiki/technology)
 * [Physics](https://github.com/jspark85/share/wiki/physics)
 * [Semiconductor](https://github.com/jspark85/share/wiki/Semiconductor)
 * [Crystal](https://github.com/jspark85/share/wiki/Crystal)
