@@ -69,3 +69,7 @@
 * [Ivan Starkov, Comprehensive Physical Modeling of Hot-Carrier Induced Degradation](http://www.iue.tuwien.ac.at/phd/starkov/)
 * [Dmitry Osintsev, Modeling Spintronic Effects in Silicon](http://www.iue.tuwien.ac.at/phd/osintsev/)
 * [Raffaele Alberto Coppeta, Dislocation Modeling in III-Nitrides](http://www.iue.tuwien.ac.at/phd/coppeta/)
+
+**Thermoelectric**
+
+* [A practical field guide to thermoelectrics: Fundamentals, synthesis, and characterization](https://aip.scitation.org/doi/full/10.1063/1.5021094)
