@@ -102,6 +102,8 @@ Materials Properties and Functions](https://th.fhi-berlin.mpg.de/th/Meetings/DFT
 * [TBmodels](https://github.com/Z2PackDev/TBmodels)
 * [kdotp-symmetry](https://github.com/greschd/kdotp-symmetry) [docs](http://z2pack.ethz.ch/kdotp-symmetry/)
 * [pyBand](https://github.com/NicoRenaud/pyBand) Extended Huckel
+* [Density-functional tight-binding for beginners](https://arxiv.org/abs/0910.5861)
+* [Empirical tight binding](http://titus.phy.qub.ac.uk/packages/LMTO/v7.11/doc/tbe.html#section1)
 
 **Superconductor**
 * [Predict the Critical Temperature of a Superconductor](https://github.com/khamidieh/predict_tc)
