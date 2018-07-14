@@ -132,3 +132,5 @@ Materials Properties and Functions](https://th.fhi-berlin.mpg.de/th/Meetings/DFT
 * [abipy](https://github.com/abinit/abipy/tree/f79b1db8daee6af6e1c74c755bbd928c24b86fc3)
 * [MacroDensity](https://github.com/WMD-group/MacroDensity)
 * [Smooth Trajectory](https://github.com/funkymunkycool/smooth_trajectory) .xyz and .cube
+* [CLUPAN - cluster expansion method and thermodynamic calculations](http://clupan.sourceforge.net/index-e.html)
+* [LanTraP - thermoelectric transport](https://arxiv.org/abs/1806.08888)
