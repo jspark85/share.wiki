@@ -18,6 +18,7 @@
 * [Hex Color Codes](http://www.color-hex.com/)
 * [Scientific Journal and Sci-Fi Themed Color Palettes for ggplot2](https://cran.r-project.org/web/packages/ggsci/vignettes/ggsci.html)
 * [Web colors](https://en.wikipedia.org/wiki/Web_colors)
+* [Gource](http://gource.io/)
 
 **SUMO (VASP)**
 
