@@ -9,6 +9,7 @@
 * Rev. Mod. Phys. 77, 1173 (2005). [Isotope effects on the optical spectra of semiconductors](https://journals.aps.org/rmp/abstract/10.1103/RevModPhys.77.1173)
 * Rev. Mod. Phys. 82, 427 (2010). [Colloquium: Structural, electronic, and transport properties of silicon nanowires](https://journals.aps.org/rmp/abstract/10.1103/RevModPhys.82.427)
 * Journal of Vacuum Science & Technology A: Vacuum, Surfaces, and Films 31, 050821 (2013). [Band offsets, Schottky barrier heights, and their effects on electronic devices](https://avs.scitation.org/doi/10.1116/1.4818426)
+* Applied Physics Reviews 2, 031304 (2015). [Compound semiconductor alloys: From atomic-scale structure to bandgap bowing](https://aip.scitation.org/doi/10.1063/1.4930002)
 
 **Review papers (Semiconductor, superconductor)**
 
