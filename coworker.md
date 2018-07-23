@@ -8,4 +8,4 @@ Co-workers
 * [Woo Hyun Han](https://woohyunhan.github.io/)
 * [Byungki Ryu](https://sites.google.com/site/cta4rbk/)
 * [Duk-Hyun Choe](https://sites.google.com/site/dhchoeprofile/contact)
-* [Sunghyun Kim](http://abinitioskim.github.io/)
+* [Sunghyun Kim](https://frssp.github.io/)
