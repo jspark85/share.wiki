@@ -41,6 +41,7 @@
 * [An Introduction to Maximally-Localized Wannier Functions](http://psi-k.net/download/highlights/Highlight_57.pdf)
 
 **Review papers (Experiment tools)**
+* [Theoretical approaches to x-ray absorption fine structure, Rev. Mod. Phys. 72, 621 (2000).](https://journals.aps.org/rmp/abstract/10.1103/RevModPhys.72.621)
 * [Cathodoluminescence for the 21st century: Learning more from light  featured, Applied Physics Reviews 4, 031103 (2017)](https://aip.scitation.org/doi/10.1063/1.4985767)
 
 **Review papers (Solar cells)**
