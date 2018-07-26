@@ -35,6 +35,7 @@
 * Rev. Mod. Phys. 84, 1419 (2012). [Maximally localized Wannier functions: Theory and applications](https://journals.aps.org/rmp/abstract/10.1103/RevModPhys.84.1419)
 * Rev. Mod. Phys. 87, 897 (2015). [Density functional theory: Its origins, rise to prominence, and future](https://journals.aps.org/rmp/abstract/10.1103/RevModPhys.87.897)
 * Rev. Mod. Phys. 89, 015003 (2017). [Electron-phonon interactions from first principles](https://journals.aps.org/rmp/abstract/10.1103/RevModPhys.89.015003)
+* [Accurate and efficient band-offset calculations from density functional theory, Computational Materials Science 151, 174-180 (2018).](https://www.sciencedirect.com/science/article/pii/S0927025618303094)
 * [Self-Interaction Correction in Density Functional Theory: The Road Less Traveled](http://psi-k.net/download/highlights/Highlight_109.pdf)
 * [Electrical Polarization and Orbital Magnetization: The Modern Theories](http://psi-k.net/download/highlights/Highlight_96.pdf)
 * [An Introduction to Maximally-Localized Wannier Functions](http://psi-k.net/download/highlights/Highlight_57.pdf)
