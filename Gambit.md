@@ -3,7 +3,7 @@
 
 **Elements**
 
-* [ChemHaiku](http://vis.sciencemag.org/chemhaiku/)
+* [Elemental Haiku](http://vis.sciencemag.org/chemhaiku/)
 
 **Knowledge**
 * [What you know vs How much you know about it](http://phdcomics.com/comics/archive.php?comicid=1056)
