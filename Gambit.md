@@ -1,6 +1,10 @@
 **Love**
 * [Let’s accelerate this LOVE AFFAIR.](https://www.energy.gov/sites/prod/files/2017/02/f34/Valentines%20PDF%20Print.pdf)
 
+**Elements**
+
+* [ChemHaiku](http://vis.sciencemag.org/chemhaiku/)
+
 **Knowledge**
 * [What you know vs How much you know about it](http://phdcomics.com/comics/archive.php?comicid=1056)
 
