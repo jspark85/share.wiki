@@ -64,3 +64,6 @@
 
 **Computation**
 * The underlying physical laws necessary for the mathematical theory of a large part of physics and the whole of chemistry are thus completely known, and the difficulty is only that the exact application of these laws leads to equations much too complicated to be soluble. It therefore becomes desirable that approximate practical methods of applying quantum mechanics should be developed, which can lead to an explanation of the main features of complex atomic systems without too much computation. -- Paul Dirac
+
+**Writing**
+* 법정, "생각만으로 글이 써지는 건 아니다. 마음에 드는 필기구와 종이의 형태와 질, 기분이 하나가 될 때 글이 된다. 만년필이 없으니 글 쓸 기분 안 나네."
