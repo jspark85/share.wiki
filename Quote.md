@@ -67,3 +67,6 @@
 
 **Writing**
 * 법정, "생각만으로 글이 써지는 건 아니다. 마음에 드는 필기구와 종이의 형태와 질, 기분이 하나가 될 때 글이 된다. 만년필이 없으니 글 쓸 기분 안 나네."
+
+**Simulations and Experiments**
+* [Simulations are like masturbation. Experiments are like sex.](https://twitter.com/mjbojdys/status/1034062806855962625?s=09)
