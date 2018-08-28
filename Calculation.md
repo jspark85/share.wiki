@@ -136,3 +136,4 @@ Materials Properties and Functions](https://th.fhi-berlin.mpg.de/th/Meetings/DFT
 * [LanTraP - thermoelectric transport](https://arxiv.org/abs/1806.08888)
 * [Galore: Broadening and weighting for simulation of photoelectron spectroscopy](https://www.theoj.org/joss-papers/joss.00773/10.21105.joss.00773.pdf)
 * [pylj: A teaching tool for classical atomistic simulation](https://www.theoj.org/jose-papers/jose.00019/10.21105.jose.00019.pdf)
+* [CIF2Cell](https://sourceforge.net/projects/cif2cell/)
