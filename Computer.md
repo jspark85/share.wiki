@@ -3,6 +3,7 @@
 * [Keyboard shortcuts for Windows](https://support.microsoft.com/en-us/help/12445/windows-keyboard-shortcuts)
 * [List of Unix commands](https://en.wikipedia.org/wiki/List_of_Unix_commands)
 * [List of DOS commands](https://en.wikipedia.org/wiki/List_of_DOS_commands)
+* [OS X에서 복사 붙여넣기가 갑자기 안 될 때 해결 방법](http://macnews.tistory.com/4087)
 
 **Python**
 * [Ideone](https://ideone.com/)
