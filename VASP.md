@@ -109,3 +109,7 @@ See [IALGO](https://cms.mpi.univie.ac.at/wiki/index.php/IALGO) and [ALGO](https:
 
 **Reduce calculation size**
 * NKRED, NKREDX, NKREDY, NKREDZ
+
+**Automation**
+
+[Custodian](https://materialsproject.github.io/custodian/index.html#)
