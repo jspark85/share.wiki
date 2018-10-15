@@ -112,4 +112,4 @@ See [IALGO](https://cms.mpi.univie.ac.at/wiki/index.php/IALGO) and [ALGO](https:
 
 **Automation**
 
-[Custodian](https://materialsproject.github.io/custodian/index.html#)
+* [Custodian](https://materialsproject.github.io/custodian/index.html#)
