@@ -110,6 +110,11 @@ See [IALGO](https://cms.mpi.univie.ac.at/wiki/index.php/IALGO) and [ALGO](https:
 **Reduce calculation size**
 * NKRED, NKREDX, NKREDY, NKREDZ
 
+**Vibrational frequency**
+
+* [dynmat](http://theory.cm.utexas.edu/vtsttools_old/dynmat/)
+* [Vibrational frequencies of CO on Ni 111 surface](https://cms.mpi.univie.ac.at/wiki/index.php/Vibrational_frequencies_of_CO_on_Ni_111_surface)
+
 **Automation**
 
 * [Custodian](https://materialsproject.github.io/custodian/index.html#)
