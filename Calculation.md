@@ -137,3 +137,5 @@ Materials Properties and Functions](https://th.fhi-berlin.mpg.de/th/Meetings/DFT
 * [Galore: Broadening and weighting for simulation of photoelectron spectroscopy](https://www.theoj.org/joss-papers/joss.00773/10.21105.joss.00773.pdf)
 * [pylj: A teaching tool for classical atomistic simulation](https://www.theoj.org/jose-papers/jose.00019/10.21105.jose.00019.pdf)
 * [CIF2Cell](https://sourceforge.net/projects/cif2cell/)
+* [SQS](http://cniu.me/2017/08/05/SQS.html)
+* [Band alignment](https://github.com/utf/bapt)
