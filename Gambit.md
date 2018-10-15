@@ -24,6 +24,7 @@
 
 **Productivity**
 * [Donald Knuth's home page, Email](https://www-cs-faculty.stanford.edu/~knuth/email.html)
+* [Thousands of scientists publish a paper every five days](https://www.nature.com/articles/d41586-018-06185-8)
 
 **North Korea**
 * [논문으로 살펴본 북한 과학의 현재](http://m.news.naver.com/read.nhn?mode=LSD&sid1=105&oid=584&aid=0000000764)
