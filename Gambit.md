@@ -95,3 +95,6 @@
 
 **Word**
 * [Diffen](https://www.diffen.com/)
+
+**Fitting**
+* [Curve fitting](https://xkcd.com/2048/)
